@@ -1,0 +1,1264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CAUSALIS — Interactive 3D Digital Twin &amp; Architecture Walkthrough</title>
+  <style>
+    :root {
+      --bg: #041814;
+      --panel: rgba(6, 34, 28, 0.88);
+      --panel-solid: #06221c;
+      --border: rgba(45, 212, 191, 0.22);
+      --text: #ecfdf5;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent-hi: #34d399;
+      --cyan: #38bdf8;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at 25% 20%, #0b3c32 0%, #041814 62%, #020e0c 100%);
+      color: var(--text);
+      font-family: var(--sans);
+      user-select: none;
+    }
+    #app {
+      display: grid;
+      grid-template-rows: 62px 1fr;
+      grid-template-columns: 1fr 370px;
+      width: 100vw;
+      height: 100vh;
+    }
+    header {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(3, 21, 17, 0.92);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-title {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: #a7f3d0;
+      opacity: 0.85;
+    }
+    .mode-switch {
+      display: flex;
+      gap: 6px;
+      background: rgba(2, 16, 13, 0.85);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .mode-btn {
+      border: 0;
+      background: transparent;
+      color: #cbd5e1;
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .mode-btn.active {
+      background: linear-gradient(135deg, #0d9488, #059669);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(16, 185, 129, 0.32);
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-ghost {
+      border: 1px solid var(--border);
+      background: rgba(6, 34, 28, 0.75);
+      color: #d1fae5;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .btn-ghost:hover { border-color: #5eead4; color: #ffffff; }
+    .btn-ghost.active {
+      background: rgba(16, 185, 129, 0.25);
+      border-color: #34d399;
+      color: #ffffff;
+    }
+
+    /* Viewport */
+    #stage-wrap {
+      position: relative;
+      overflow: hidden;
+      cursor: grab;
+    }
+    #stage-wrap:active { cursor: grabbing; }
+    canvas#scene {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .hud-top-left {
+      position: absolute;
+      top: 14px;
+      left: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      pointer-events: none;
+    }
+    .hud-chip {
+      pointer-events: auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      backdrop-filter: blur(8px);
+      font-size: 11.5px;
+      line-height: 1.35;
+    }
+    .hud-chip b {
+      font-family: var(--mono);
+      font-size: 14px;
+      display: block;
+      color: #ffffff;
+    }
+    .hud-bottom-left {
+      position: absolute;
+      bottom: 14px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: none;
+    }
+    .timeline-bar {
+      pointer-events: auto;
+      flex: 1;
+      max-width: 720px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hint-pill {
+      pointer-events: auto;
+      background: rgba(3, 21, 17, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 11px;
+      color: #99f6e4;
+      white-space: nowrap;
+    }
+    .phase-pill {
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .phase-warmup { background: rgba(148, 163, 184, 0.22); color: #e2e8f0; }
+    .phase-closure { background: rgba(239, 68, 68, 0.25); color: #fecaca; border: 1px solid rgba(248, 113, 113, 0.45); }
+    .phase-recovery { background: rgba(16, 185, 129, 0.22); color: #a7f3d0; }
+
+    /* Sidebar */
+    aside {
+      border-left: 1px solid var(--border);
+      background: rgba(4, 24, 20, 0.94);
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: rgba(7, 38, 31, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px;
+    }
+    .card h2 {
+      margin: 0 0 8px 0;
+      font-size: 12px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #6ee7b7;
+    }
+    .card p {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+    .policy-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .policy-btn {
+      width: 100%;
+      text-align: left;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      background: rgba(3, 21, 17, 0.65);
+      color: #e2e8f0;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .policy-btn:hover { border-color: #5eead4; }
+    .policy-btn.active-baseline {
+      border-color: #10b981;
+      background: rgba(16, 185, 129, 0.18);
+    }
+    .policy-btn.active-closure {
+      border-color: #fb923c;
+      background: rgba(234, 88, 12, 0.18);
+    }
+    .policy-btn.active-managed {
+      border-color: #38bdf8;
+      background: rgba(14, 165, 233, 0.18);
+    }
+    .policy-title { font-size: 12.5px; font-weight: 700; display: flex; justify-content: space-between; }
+    .policy-desc { font-size: 11px; color: #94a3b8; margin-top: 2px; }
+
+    .control-row {
+      margin-top: 10px;
+    }
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: #d1fae5;
+      margin-bottom: 4px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: #10b981;
+      cursor: pointer;
+    }
+
+    .bar-row {
+      margin-top: 8px;
+      font-size: 11px;
+    }
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 3px;
+      color: #cbd5e1;
+    }
+    .bar-track {
+      height: 8px;
+      border-radius: 99px;
+      background: rgba(15, 23, 42, 0.8);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.25s ease;
+    }
+
+    .layer-item {
+      padding: 9px 10px;
+      border-radius: 9px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(3, 21, 17, 0.65);
+      cursor: pointer;
+      margin-top: 6px;
+      transition: all 0.16s ease;
+    }
+    .layer-item:hover { border-color: #5eead4; }
+    .layer-item.selected {
+      border-color: #34d399;
+      background: rgba(16, 185, 129, 0.18);
+    }
+    .layer-item .l-name { font-size: 12px; font-weight: 700; color: #ffffff; }
+    .layer-item .l-files { font-family: var(--mono); font-size: 10px; color: #6ee7b7; margin-top: 2px; }
+
+    .kv-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .kv {
+      background: rgba(2, 16, 13, 0.72);
+      border: 1px solid rgba(45, 212, 191, 0.15);
+      border-radius: 8px;
+      padding: 7px 9px;
+    }
+    .kv span { display: block; font-size: 10px; color: #94a3b8; font-family: var(--mono); }
+    .kv strong { font-size: 13px; font-family: var(--mono); color: #ffffff; }
+
+    .bridge-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .bridge-pill {
+      padding: 7px 6px;
+      border-radius: 8px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      background: rgba(2, 16, 13, 0.7);
+      color: #e2e8f0;
+      font-size: 11px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+    }
+    .bridge-pill.closed {
+      border-color: #ef4444;
+      background: rgba(239, 68, 68, 0.2);
+      color: #fecaca;
+    }
+
+    @media (max-width: 960px) {
+      #app {
+        grid-template-columns: 1fr;
+        grid-template-rows: 62px 54vh 1fr;
+      }
+      aside {
+        border-left: 0;
+        border-top: 1px solid var(--border);
+      }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 44 44" aria-hidden="true">
+        <rect width="44" height="44" rx="11" fill="#126052"/>
+        <g fill="none" stroke="#f3fff6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2">
+          <path d="m11 28 10-16 4 6.5"/>
+          <path d="m18 28 7.5-12 7.5 12"/>
+          <path d="M11 28h6m8 0h8"/>
+        </g>
+      </svg>
+      <div>
+        <div class="brand-title">
+          CAUSALIS
+          <span class="badge">3D INTERACTIVE WALKTHROUGH · v2.4.0</span>
+        </div>
+        <div class="brand-sub">Urban Decision Intelligence &amp; Traffic Simulation Platform · Ahmedabad AMC</div>
+      </div>
+    </div>
+
+    <div class="mode-switch" role="tablist" aria-label="3D View Mode">
+      <button class="mode-btn active" id="btn-mode-city" role="tab" aria-selected="true">3D Traffic Digital Twin</button>
+      <button class="mode-btn" id="btn-mode-stack" role="tab" aria-selected="false">3D Architecture Stack</button>
+    </div>
+
+    <div class="header-actions">
+      <button class="btn-ghost active" id="btn-orbit">Auto-Orbit: ON</button>
+      <button class="btn-ghost" id="btn-reset-cam">Reset 3D View</button>
+    </div>
+  </header>
+
+  <main id="stage-wrap">
+    <canvas id="scene"></canvas>
+
+    <div class="hud-top-left" id="hud-city">
+      <div class="hud-chip">
+        <span>Active Vehicles</span>
+        <b id="hud-active">0</b>
+      </div>
+      <div class="hud-chip">
+        <span>Queued (FIFO)</span>
+        <b id="hud-queued" style="color:#fbbf24">0</b>
+      </div>
+      <div class="hud-chip">
+        <span>Spillback Held</span>
+        <b id="hud-spill" style="color:#f87171">0</b>
+      </div>
+      <div class="hud-chip">
+        <span>Hospital Access Probe</span>
+        <b id="hud-hosp" style="color:#38bdf8">6.2 min</b>
+      </div>
+    </div>
+
+    <div class="hud-top-left" id="hud-stack" style="display:none;">
+      <div class="hud-chip">
+        <span>Selected Layer</span>
+        <b id="hud-layer-name">5. Municipal Decision UI</b>
+      </div>
+      <div class="hud-chip">
+        <span>Citywide Graph Scale</span>
+        <b style="color:#6ee7b7">69,541 nodes · 163,170 arcs</b>
+      </div>
+    </div>
+
+    <div class="hud-bottom-left">
+      <div class="timeline-bar" id="timeline-bar">
+        <button class="btn-ghost" id="btn-play">Pause</button>
+        <span class="phase-pill phase-closure" id="phase-pill">Closure Active</span>
+        <input type="range" id="time-slider" min="0" max="255" value="105" aria-label="Simulation timeline minute" />
+        <span style="font-family:var(--mono);font-size:12px;min-width:74px;text-align:right;" id="time-label">18:30 IST</span>
+      </div>
+      <div class="timeline-bar" id="stack-bar" style="display:none;">
+        <button class="btn-ghost active" id="btn-pulse">Send Simulation Request Pulse</button>
+        <span style="font-size:11.5px;color:#cbd5e1;">Explode Depth</span>
+        <input type="range" id="explode-slider" min="0.45" max="2.1" step="0.05" value="1.25" aria-label="Explode 3D stack layers" />
+      </div>
+      <div class="hint-pill" id="hint-pill">Drag to orbit 3D · Scroll to zoom · Click any bridge to close</div>
+    </div>
+  </main>
+
+  <aside>
+    <!-- Sidebar: City Twin Mode -->
+    <div id="panel-city">
+      <div class="card">
+        <h2>1. Paired Policy Comparison</h2>
+        <p style="margin-bottom:8px;">CAUSALIS evaluates identical seeded IST departures across all three policies simultaneously:</p>
+        <div class="policy-list">
+          <button class="policy-btn" data-policy="baseline">
+            <div class="policy-title"><span>Open-Road Baseline</span><span style="color:#34d399;font-family:var(--mono)">REF</span></div>
+            <div class="policy-desc">All Sabarmati crossings open; baseline queue &amp; hospital reference.</div>
+          </button>
+          <button class="policy-btn active-closure" data-policy="closure">
+            <div class="policy-title"><span>Closure + Ordinary Rerouting</span><span style="color:#fb923c;font-family:var(--mono)">SPILLBACK</span></div>
+            <div class="policy-desc">Finite link FIFO capacity + 140 veh/lane-km upstream queue spillback.</div>
+          </button>
+          <button class="policy-btn" data-policy="managed">
+            <div class="policy-title"><span>Managed Diversion Trial</span><span style="color:#38bdf8;font-family:var(--mono)">GUIDED</span></div>
+            <div class="policy-desc">75% guided diversion compliance + 15% junction capacity shift.</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:12px;">
+        <h2>2. Closed Sabarmati Crossing</h2>
+        <p>Click a bridge in the 3D scene or choose below:</p>
+        <div class="bridge-pills">
+          <button class="bridge-pill" data-bridge="0">North Bridge</button>
+          <button class="bridge-pill closed" data-bridge="1">Central Bridge</button>
+          <button class="bridge-pill" data-bridge="2">South Bridge</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:12px;">
+        <h2>3. Scenario Conditions (IST)</h2>
+        <div class="control-row">
+          <div class="control-label"><span>Demand Scale</span><strong id="val-demand" style="font-family:var(--mono)">1.00×</strong></div>
+          <input type="range" id="demand-slider" min="0.5" max="2.0" step="0.1" value="1.0" />
+        </div>
+        <div class="control-row">
+          <div class="control-label"><span>Monsoon Rainfall</span><strong id="val-rain" style="font-family:var(--mono)">0 mm/h</strong></div>
+          <input type="range" id="rain-slider" min="0" max="95" step="5" value="0" />
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:12px;">
+        <h2>4. Live Paired Impact Bars</h2>
+        <div class="bar-row">
+          <div class="bar-head"><span>Open-Road Baseline Queue</span><span id="bar-txt-base" style="font-family:var(--mono)">18 veh</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bar-base" style="width:12%;background:#10b981"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-head"><span>Closure + Spillback Queue</span><span id="bar-txt-close" style="font-family:var(--mono)">146 veh</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bar-close" style="width:85%;background:#f97316"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-head"><span>Managed Diversion Queue</span><span id="bar-txt-mgr" style="font-family:var(--mono)">72 veh</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bar-mgr" style="width:42%;background:#38bdf8"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sidebar: Architecture Stack Mode -->
+    <div id="panel-stack" style="display:none;">
+      <div class="card">
+        <h2>Exploded 3D System Layers</h2>
+        <p>Click any layer in the 3D stack or list below to inspect how CAUSALIS processes municipal scenarios:</p>
+        <div id="layer-list"></div>
+      </div>
+      <div class="card" style="margin-top:12px;" id="layer-detail-card">
+        <h2 id="detail-title">Layer Details</h2>
+        <p id="detail-desc"></p>
+        <div class="kv-grid" id="detail-metrics"></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:auto;">
+      <h2>Verified Citywide Scale</h2>
+      <div class="kv-grid">
+        <div class="kv"><span>NODES</span><strong>69,541</strong></div>
+        <div class="kv"><span>SEGMENTS</span><strong>89,979</strong></div>
+        <div class="kv"><span>DIRECTED ARCS</span><strong>163,170</strong></div>
+        <div class="kv"><span>HOSPITALS</span><strong>603</strong></div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<script>
+(() => {
+  const canvas = document.getElementById("scene");
+  const wrap = document.getElementById("stage-wrap");
+  const ctx = canvas.getContext("2d");
+
+  // ---------- State ----------
+  const state = {
+    mode: "city", // "city" | "stack"
+    policy: "closure", // "baseline" | "closure" | "managed"
+    closedBridge: 1, // 0 north, 1 central, 2 south
+    minute: 105, // 0..255 (warmup 0..45, closure 45..165, recovery 165..255)
+    playing: true,
+    demand: 1.0,
+    rain: 0,
+    autoOrbit: true,
+    explode: 1.25,
+    selectedLayer: 4, // 0 bottom .. 4 top
+    pulseTime: 0,
+    pulseActive: false,
+    cam: { yaw: -0.68, pitch: 0.56, dist: 640, panX: 0, panY: 12 },
+    drag: null,
+    hoverBridge: -1,
+    hoverLayer: -1,
+    hitRegions: [], // { kind, idx, poly }
+  };
+
+  const LAYERS = [
+    {
+      name: "1. Ahmedabad Citywide Graph",
+      files: "model/citygraph.py · data/city.json",
+      colorTop: ["#0f766e", "#115e59"],
+      colorSide: ["#072c28", "#0a3f39"],
+      stroke: "#2dd4bf",
+      desc: "Directed OpenStreetMap road network inside the 2016 Ahmedabad Municipal Corporation (AMC) boundary (438.57 km²) plus a ~4 km routing buffer. Enforces grade separation (flyovers/underpasses never falsely intersect) and explicit OSM turn restrictions.",
+      metrics: [["NODES", "69,541"], ["SEGMENTS", "89,979"], ["ARCS", "163,170"], ["CENTERLINE", "8,260.8 km"]]
+    },
+    {
+      name: "2. Mesoscopic Engine (v2.4.0)",
+      files: "model/city_engine.py · city_experiment.py",
+      colorTop: ["#15803d", "#166534"],
+      colorSide: ["#0b361f", "#104b2b"],
+      stroke: "#4ade80",
+      desc: "Extracts an affected corridor subnetwork and executes paired seeded runs across Open Baseline, Ordinary Closure, and Managed Diversion. Models turn-aware A* routing, FIFO headway admission, 140 veh/lane-km spillback storage, and 10-minute dynamic replanning.",
+      metrics: [["WARM-UP", "45 min"], ["RECOVERY", "90 min"], ["REPLAN", "10 min"], ["VERSION", "2.4.0"]]
+    },
+    {
+      name: "3. Scenario & Traffic Evidence",
+      files: "model/city_plan.py · api/traffic.py",
+      colorTop: ["#0369a1", "#075985"],
+      colorSide: ["#082f49", "#0a3f62"],
+      stroke: "#38bdf8",
+      desc: "Compiles plain-English IST date/time scenario queries deterministically without black-box guessing. Integrates optional server-side TomTom Flow v4 or HERE Traffic v7 snapshots, or falls back to clearly labeled IST weekday/weekend diurnal profiles.",
+      metrics: [["TIMEZONE", "IST (UTC+5:30)"], ["LIVE FEEDS", "TomTom / HERE"], ["FALLBACK", "IST Diurnal"], ["PARSER", "Deterministic"]]
+    },
+    {
+      name: "4. Dual Execution Runtime",
+      files: "api/main.py · api/storage.py · runtime/worker.js",
+      colorTop: ["#047857", "#065f46"],
+      colorSide: ["#052e23", "#074233"],
+      stroke: "#34d399",
+      desc: "Runs at full speed via FastAPI + Uvicorn with SHA-256 exact-match caching in SQLite or PostgreSQL and concurrency coalescing, OR falls back automatically to an offline in-browser Pyodide WebAssembly CPython worker.",
+      metrics: [["BACKEND", "FastAPI"], ["CACHE", "SQLite / PG"], ["OFFLINE", "Pyodide WASM"], ["SLOTS", "1–32"]]
+    },
+    {
+      name: "5. Municipal Decision Workbench",
+      files: "frontend/app/page.tsx · Brief.tsx · ResultsPanel.tsx",
+      colorTop: ["#10b981", "#059669"],
+      colorSide: ["#064e3b", "#047857"],
+      stroke: "#6ee7b7",
+      desc: "Presents interactive citywide road selection, minute-by-minute 2D replay, baseline road-use exposure audits, nearest-hospital travel time comparisons, Print/PDF executive briefs, and full JSON provenance exports.",
+      metrics: [["UI", "Next.js 15"], ["HOSPITALS", "603 mapped"], ["EXPORT", "PDF & JSON"], ["REPORT", "v4.1"]]
+    }
+  ];
+
+  // ---------- 3D Math & Projection ----------
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const rect = wrap.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  function project(x, y, z) {
+    const { yaw, pitch, dist, panX, panY } = state.cam;
+    const cy = Math.cos(yaw), sy = Math.sin(yaw);
+    const cp = Math.cos(pitch), sp = Math.sin(pitch);
+    // Rotate around Y (yaw)
+    const x1 = x * cy - z * sy;
+    const z1 = x * sy + z * cy;
+    // Rotate around X (pitch) -> y is up
+    const y2 = y * cp - z1 * sp;
+    const z2 = y * sp + z1 * cp;
+    const fov = 760;
+    const camZ = dist - z2;
+    const scale = fov / Math.max(140, camZ);
+    const w = wrap.clientWidth;
+    const h = wrap.clientHeight;
+    return {
+      x: w * 0.5 + panX + x1 * scale,
+      y: h * 0.52 + panY - y2 * scale,
+      depth: z2,
+      scale
+    };
+  }
+
+  function makeBoxFaces(cx, cy, cz, w, h, d, topCol, leftCol, rightCol, strokeCol) {
+    const hw = w / 2, hh = h / 2, hd = d / 2;
+    const pts = [
+      [cx - hw, cy - hh, cz - hd], // 0: b-bl
+      [cx + hw, cy - hh, cz - hd], // 1: b-br
+      [cx + hw, cy - hh, cz + hd], // 2: b-fr
+      [cx - hw, cy - hh, cz + hd], // 3: b-fl
+      [cx - hw, cy + hh, cz - hd], // 4: t-bl
+      [cx + hw, cy + hh, cz - hd], // 5: t-br
+      [cx + hw, cy + hh, cz + hd], // 6: t-fr
+      [cx - hw, cy + hh, cz + hd], // 7: t-fl
+    ];
+    const proj = pts.map(p => project(p[0], p[1], p[2]));
+    const quads = [
+      { idx: [4, 5, 6, 7], fill: topCol, stroke: strokeCol },
+      { idx: [0, 1, 5, 4], fill: leftCol, stroke: null },
+      { idx: [1, 2, 6, 5], fill: rightCol, stroke: null },
+      { idx: [2, 3, 7, 6], fill: leftCol, stroke: null },
+      { idx: [3, 0, 4, 7], fill: rightCol, stroke: null },
+    ];
+    return quads.map(q => {
+      const p = q.idx.map(i => proj[i]);
+      // Backface culling in screen space
+      const area = (p[1].x - p[0].x) * (p[2].y - p[0].y) - (p[1].y - p[0].y) * (p[2].x - p[0].x);
+      const avgDepth = p.reduce((s, v) => s + v.depth, 0) / 4;
+      return { pts: p, fill: q.fill, stroke: q.stroke, depth: avgDepth, visible: area < 0 };
+    }).filter(f => f.visible);
+  }
+
+  function drawPoly(pts, fill, stroke, lineWidth = 1) {
+    ctx.beginPath();
+    ctx.moveTo(pts[0].x, pts[0].y);
+    for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+    ctx.closePath();
+    if (fill) {
+      ctx.fillStyle = fill;
+      ctx.fill();
+    }
+    if (stroke) {
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = lineWidth;
+      ctx.stroke();
+    }
+  }
+
+  // ---------- City Simulation Model (Visual Twin) ----------
+  const BRIDGE_Z = [-105, 0, 105];
+  const BRIDGE_NAMES = ["North Bridge (Gandhi)", "Central Bridge (Nehru)", "South Bridge (Sardar)"];
+  const BUILDINGS = [
+    // West bank
+    [-165, -135, 36, 48, 34], [-125, -145, 28, 32, 26], [-185, -55, 38, 66, 36],
+    [-132, -48, 26, 38, 26], [-172, 48, 34, 54, 34], [-125, 55, 26, 30, 26],
+    [-178, 132, 36, 42, 32], [-128, 140, 28, 28, 28],
+    // East bank
+    [128, -138, 30, 36, 28], [174, -126, 38, 58, 34], [134, -46, 28, 44, 28],
+    [182, -52, 34, 34, 32], [126, 52, 28, 36, 28], [178, 48, 36, 68, 36],
+    [136, 138, 30, 34, 28], [182, 130, 34, 46, 32],
+  ];
+
+  const vehicles = [];
+  for (let i = 0; i < 84; i++) {
+    vehicles.push({
+      id: i,
+      lane: i % 3, // preferred bridge 0, 1, 2
+      dir: i % 2 === 0 ? 1 : -1, // 1: W->E, -1: E->W
+      t: (i / 84),
+      speedJitter: 0.85 + ((i * 37) % 30) / 100,
+    });
+  }
+
+  function computeTelemetry() {
+    const m = state.minute;
+    const isClosure = m >= 45 && m <= 165;
+    const isWarmup = m < 45;
+    // Closure progress envelope (0 outside, ramps up during closure, decays during recovery)
+    let env = 0;
+    if (isClosure) {
+      env = Math.min(1, (m - 45) / 28);
+    } else if (m > 165) {
+      env = Math.max(0, 1 - (m - 165) / 62);
+    }
+    const rainFactor = 1 + (state.rain / 95) * 0.55;
+    const load = state.demand * rainFactor;
+
+    const baseQ = Math.round(14 * load * (isWarmup ? 0.65 : 1));
+    const closeQ = Math.round(baseQ + env * 132 * load);
+    const mgrQ = Math.round(baseQ + env * 58 * load);
+
+    let activeQ = baseQ;
+    if (state.policy === "closure") activeQ = closeQ;
+    else if (state.policy === "managed") activeQ = mgrQ;
+
+    const activeVeh = Math.round((isWarmup ? 280 : 410) * state.demand + activeQ * 0.8);
+    const spillHeld = state.policy === "baseline" ? 0 : Math.round(activeQ * (state.policy === "closure" ? 0.34 : 0.11));
+    const hospMin = (5.8 * rainFactor + (state.policy === "baseline" ? 0 : state.policy === "closure" ? env * 4.4 * load : env * 1.6 * load)).toFixed(1);
+
+    return { isClosure, isWarmup, env, baseQ, closeQ, mgrQ, activeQ, activeVeh, spillHeld, hospMin };
+  }
+
+  // ---------- Render City Mode ----------
+  function renderCity(dt, tel) {
+    state.hitRegions = [];
+    const drawList = [];
+
+    // 1. Base Slab (Ahmedabad Ground)
+    const slabFaces = makeBoxFaces(0, -14, 0, 440, 20, 340, "#082922", "#041814", "#06201a", "rgba(45,212,191,0.28)");
+    slabFaces.forEach(f => drawList.push({ ...f, kind: "poly", orderBias: -500 }));
+
+    // 2. Grid lines on ground
+    const gridLines = [];
+    for (let gx = -200; gx <= 200; gx += 40) {
+      gridLines.push([project(gx, -3.5, -160), project(gx, -3.5, 160)]);
+    }
+    for (let gz = -160; gz <= 160; gz += 40) {
+      gridLines.push([project(-210, -3.5, gz), project(210, -3.5, gz)]);
+    }
+
+    // 3. Sabarmati River ribbon
+    const riverPts = [];
+    const riverSteps = 14;
+    for (let i = 0; i <= riverSteps; i++) {
+      const z = -168 + (336 * i) / riverSteps;
+      const cx = Math.sin(z * 0.015) * 14;
+      riverPts.push({ l: project(cx - 28, -2.5, z), r: project(cx + 28, -2.5, z), c: project(cx, -2.2, z) });
+    }
+
+    // 4. Buildings
+    BUILDINGS.forEach(([bx, bz, bw, bh, bd], idx) => {
+      const isHosp = idx === 4; // West bank hospital building
+      const top = isHosp ? "#0284c7" : "#115e59";
+      const left = isHosp ? "#0c4a6e" : "#082f28";
+      const right = isHosp ? "#0369a1" : "#0d443a";
+      const stroke = isHosp ? "#38bdf8" : "rgba(94,234,212,0.28)";
+      makeBoxFaces(bx, bh / 2 - 4, bz, bw, bh, bd, top, left, right, stroke).forEach(f => drawList.push({ ...f, kind: "poly", orderBias: 0 }));
+    });
+
+    // 5. Bridges (3D elevated decks)
+    BRIDGE_Z.forEach((bz, bi) => {
+      const isClosed = state.policy !== "baseline" && tel.isClosure && state.closedBridge === bi;
+      const isManagedAlt = state.policy === "managed" && tel.isClosure && state.closedBridge !== bi;
+      const isHover = state.hoverBridge === bi;
+      const deckCol = isClosed ? "#7f1d1d" : isManagedAlt ? "#0e7490" : isHover ? "#15803d" : "#1e293b";
+      const strokeCol = isClosed ? "#f87171" : isManagedAlt ? "#38bdf8" : isHover ? "#6ee7b7" : "#475569";
+      const faces = makeBoxFaces(0, 5, bz, 196, 6, 22, deckCol, "#0f172a", "#1e293b", strokeCol);
+      faces.forEach((f, fi) => {
+        drawList.push({ ...f, kind: "poly", orderBias: 15 });
+        if (fi === 0) state.hitRegions.push({ kind: "bridge", idx: bi, poly: f.pts });
+      });
+
+      // Bridge pillars in water
+      [-45, 45].forEach(px => {
+        makeBoxFaces(px, -0.5, bz, 10, 9, 14, "#334155", "#1e293b", "#0f172a", null)
+          .forEach(f => drawList.push({ ...f, kind: "poly", orderBias: 8 }));
+      });
+    });
+
+    // 6. Queue Spillback 3D Columns at upstream approaches when closure active
+    if (state.policy !== "baseline" && tel.env > 0.05) {
+      const closedZ = BRIDGE_Z[state.closedBridge];
+      const qHeight = Math.max(10, (tel.activeQ / 160) * 86);
+      const qColorTop = state.policy === "closure" ? "#fed7aa" : "#bae6fd";
+      const qColorL = state.policy === "closure" ? "#dc2626" : "#0284c7";
+      const qColorR = state.policy === "closure" ? "#ea580c" : "#0369a1";
+      [[-92, closedZ - 16], [92, closedZ + 16]].forEach(([qx, qz]) => {
+        makeBoxFaces(qx, qHeight / 2 + 2, qz, 16, qHeight, 16, qColorTop, qColorL, qColorR, "#ffffff")
+          .forEach(f => drawList.push({ ...f, kind: "poly", orderBias: 28 }));
+      });
+    }
+
+    // ---------- Paint Background + Ground + River + Roads ----------
+    ctx.clearRect(0, 0, wrap.clientWidth, wrap.clientHeight);
+
+    // Draw base slab first
+    drawList.filter(d => d.orderBias < 0).sort((a, b) => a.depth - b.depth).forEach(d => drawPoly(d.pts, d.fill, d.stroke, 1));
+
+    // Grid lines
+    ctx.strokeStyle = "rgba(45, 212, 191, 0.10)";
+    ctx.lineWidth = 1;
+    gridLines.forEach(([a, b]) => {
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    });
+
+    // River polygons
+    for (let i = 0; i < riverPts.length - 1; i++) {
+      const a = riverPts[i], b = riverPts[i + 1];
+      drawPoly([a.l, a.r, b.r, b.l], "rgba(14, 116, 144, 0.78)", "rgba(56, 189, 248, 0.22)", 1);
+    }
+    // Animated water shimmer line
+    ctx.save();
+    ctx.strokeStyle = "rgba(103, 232, 249, 0.45)";
+    ctx.lineWidth = 2;
+    ctx.setLineDash([12, 16]);
+    ctx.lineDashOffset = -(performance.now() * 0.03);
+    ctx.beginPath();
+    riverPts.forEach((p, i) => i === 0 ? ctx.moveTo(p.c.x, p.c.y) : ctx.lineTo(p.c.x, p.c.y));
+    ctx.stroke();
+    ctx.restore();
+
+    // West & East Arterial Roads (N-S corridors)
+    [-98, 98].forEach(rx => {
+      const p1 = project(rx, -1.5, -155);
+      const p2 = project(rx, -1.5, 155);
+      ctx.strokeStyle = "#1e293b";
+      ctx.lineWidth = 14 * p1.scale;
+      ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+      ctx.strokeStyle = state.policy === "managed" && tel.isClosure ? "rgba(56, 189, 248, 0.65)" : "rgba(52, 211, 153, 0.35)";
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+    });
+
+    // Approach spurs to bridges
+    BRIDGE_Z.forEach(bz => {
+      const w1 = project(-195, -1.5, bz), w2 = project(-98, -1.5, bz);
+      const e1 = project(98, -1.5, bz), e2 = project(195, -1.5, bz);
+      ctx.strokeStyle = "#1e293b";
+      ctx.lineWidth = 11 * w2.scale;
+      ctx.beginPath(); ctx.moveTo(w1.x, w1.y); ctx.lineTo(w2.x, w2.y); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(e1.x, e1.y); ctx.lineTo(e2.x, e2.y); ctx.stroke();
+    });
+
+    // Draw 3D buildings, bridges, queue bars sorted by depth
+    drawList.filter(d => d.orderBias >= 0).sort((a, b) => a.depth - b.depth).forEach(d => drawPoly(d.pts, d.fill, d.stroke, 1.2));
+
+    // Update & Draw 3D Moving Vehicles
+    const rainPenalty = 1 - (state.rain / 95) * 0.38;
+    const altBridges = [0, 1, 2].filter(b => b !== state.closedBridge);
+    vehicles.forEach(v => {
+      let bridgeIdx = v.lane;
+      let speedMul = 1.0 * rainPenalty;
+      if (state.policy !== "baseline" && tel.isClosure && bridgeIdx === state.closedBridge) {
+        // Reroute onto alternatives
+        bridgeIdx = altBridges[v.id % 2];
+        speedMul *= state.policy === "closure" ? (0.42 / Math.max(0.7, state.demand * 0.85)) : 0.78;
+      } else if (state.policy === "closure" && tel.isClosure) {
+        speedMul *= 0.65;
+      }
+      if (state.playing) {
+        v.t = (v.t + dt * 0.16 * v.speedJitter * speedMul) % 1;
+      }
+      const xProgress = v.dir > 0 ? (-185 + v.t * 370) : (185 - v.t * 370);
+      const laneOffset = v.dir > 0 ? 4.5 : -4.5;
+      const bz = BRIDGE_Z[bridgeIdx] + laneOffset;
+      const yLift = Math.abs(xProgress) < 98 ? 9.5 : 1.5;
+      const p = project(xProgress, yLift, bz);
+      const col = (state.policy === "closure" && tel.isClosure) ? "#fbbf24"
+        : (state.policy === "managed" && tel.isClosure) ? "#38bdf8"
+        : "#34d399";
+      const r = Math.max(2.2, 4.2 * p.scale);
+      ctx.fillStyle = col;
+      ctx.beginPath();
+      ctx.roundRect(p.x - r, p.y - r * 0.7, r * 2, r * 1.4, 2);
+      ctx.fill();
+    });
+
+    // Barricade & Labels on Bridges + Hospital Beacon
+    BRIDGE_Z.forEach((bz, bi) => {
+      const isClosed = state.policy !== "baseline" && tel.isClosure && state.closedBridge === bi;
+      const lbl = project(0, 18, bz);
+      ctx.font = "600 11px " + getComputedStyle(document.body).getPropertyValue("--mono");
+      ctx.textAlign = "center";
+      if (isClosed) {
+        const pulse = 8 + Math.sin(performance.now() * 0.006) * 3;
+        ctx.fillStyle = "rgba(239, 68, 68, 0.28)";
+        ctx.beginPath(); ctx.arc(lbl.x, lbl.y + 10, pulse * 1.6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "#fecaca";
+        ctx.fillText("CLOSED · " + BRIDGE_NAMES[bi].split(" ")[0].toUpperCase(), lbl.x, lbl.y - 4);
+      } else {
+        ctx.fillStyle = state.hoverBridge === bi ? "#ffffff" : "rgba(209, 250, 229, 0.85)";
+        ctx.fillText(BRIDGE_NAMES[bi].split(" (")[0], lbl.x, lbl.y);
+      }
+    });
+
+    // Hospital Beacon
+    const hb = project(-172, 62, 48);
+    ctx.fillStyle = "#38bdf8";
+    ctx.beginPath(); ctx.arc(hb.x, hb.y, 5, 0, Math.PI * 2); ctx.fill();
+    ctx.font = "700 10.5px " + getComputedStyle(document.body).getPropertyValue("--mono");
+    ctx.fillStyle = "#bae6fd";
+    ctx.textAlign = "center";
+    ctx.fillText("TARGET HOSPITAL", hb.x, hb.y - 10);
+
+    // Spillback Label
+    if (state.policy !== "baseline" && tel.env > 0.05) {
+      const qHeight = Math.max(10, (tel.activeQ / 160) * 86);
+      const ql = project(-92, qHeight + 14, BRIDGE_Z[state.closedBridge] - 16);
+      ctx.fillStyle = state.policy === "closure" ? "#fed7aa" : "#bae6fd";
+      ctx.fillText((state.policy === "closure" ? "SPILLBACK " : "MANAGED Q ") + tel.activeQ + " veh", ql.x, ql.y);
+    }
+
+    // 3D Rain streaks if rain > 0
+    if (state.rain > 0) {
+      const drops = Math.min(110, Math.round(state.rain * 1.2));
+      ctx.strokeStyle = "rgba(125, 211, 252, 0.35)";
+      ctx.lineWidth = 1;
+      const tNow = performance.now() * 0.4;
+      for (let i = 0; i < drops; i++) {
+        const rx = ((i * 97 + tNow * 0.3) % wrap.clientWidth);
+        const ry = ((i * 61 + tNow) % wrap.clientHeight);
+        ctx.beginPath();
+        ctx.moveTo(rx, ry);
+        ctx.lineTo(rx - 4, ry + 14);
+        ctx.stroke();
+      }
+    }
+  }
+
+  // ---------- Render 3D Exploded Architecture Stack Mode ----------
+  function renderStack(dt) {
+    state.hitRegions = [];
+    ctx.clearRect(0, 0, wrap.clientWidth, wrap.clientHeight);
+
+    const gap = 52 * state.explode;
+    const baseY = -gap * 2;
+    const slabW = 240, slabD = 180, slabH = 14;
+
+    // Vertical corner pillars / spines
+    const corners = [[-105, -75], [105, -75], [105, 75], [-105, 75]];
+    ctx.strokeStyle = "rgba(94, 234, 212, 0.22)";
+    ctx.lineWidth = 1.5;
+    corners.forEach(([cx, cz]) => {
+      const a = project(cx, baseY - 12, cz);
+      const b = project(cx, baseY + gap * 4 + 18, cz);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    });
+
+    // Collect all faces across layers for proper depth sorting
+    const allFaces = [];
+    LAYERS.forEach((layer, li) => {
+      const ly = baseY + li * gap;
+      const isSel = state.selectedLayer === li;
+      const isHov = state.hoverLayer === li;
+      const topCol = isSel ? layer.colorTop[1] : layer.colorTop[0];
+      const stroke = isSel ? "#ffffff" : isHov ? "#a7f3d0" : layer.stroke;
+      const w = isSel ? slabW + 12 : slabW;
+      const d = isSel ? slabD + 10 : slabD;
+      const faces = makeBoxFaces(0, ly, 0, w, slabH, d, topCol, layer.colorSide[0], layer.colorSide[1], stroke);
+      faces.forEach((f, fi) => {
+        allFaces.push({ ...f, li, isTop: fi === 0, isSel });
+        if (fi === 0) state.hitRegions.push({ kind: "layer", idx: li, poly: f.pts });
+      });
+    });
+
+    allFaces.sort((a, b) => a.depth - b.depth).forEach(f => {
+      drawPoly(f.pts, f.fill, f.stroke, f.isSel ? 2.2 : 1.2);
+      if (f.isTop) {
+        const layer = LAYERS[f.li];
+        const center = project(0, baseY + f.li * gap + slabH / 2 + 2, 0);
+        ctx.font = "700 12.5px " + getComputedStyle(document.body).getPropertyValue("--sans");
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#ffffff";
+        ctx.fillText(layer.name, center.x, center.y - 3);
+        ctx.font = "500 10px " + getComputedStyle(document.body).getPropertyValue("--mono");
+        ctx.fillStyle = "#ccfbf1";
+        ctx.fillText(layer.files, center.x, center.y + 13);
+      }
+    });
+
+    // Animated Data-Flow Pulse Packets traveling through the 3D Stack
+    if (state.pulseActive) {
+      state.pulseTime += dt * 0.55;
+      if (state.pulseTime >= 2) {
+        state.pulseActive = false;
+        state.pulseTime = 0;
+      }
+    }
+    const tCycle = state.pulseActive ? state.pulseTime : ((performance.now() * 0.00055) % 2);
+    const down = tCycle <= 1;
+    const u = down ? tCycle : (2 - tCycle); // 1 -> 0 -> 1
+    const py = baseY + (1 - u) * gap * 4 + 8;
+    const pkt = project(0, py, 0);
+    const pktCol = down ? "#38bdf8" : "#34d399";
+    ctx.fillStyle = down ? "rgba(56, 189, 248, 0.25)" : "rgba(52, 211, 153, 0.25)";
+    ctx.beginPath(); ctx.arc(pkt.x, pkt.y, 16, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = pktCol;
+    ctx.beginPath(); ctx.arc(pkt.x, pkt.y, 6.5, 0, Math.PI * 2); ctx.fill();
+    ctx.font = "700 10.5px " + getComputedStyle(document.body).getPropertyValue("--mono");
+    ctx.textAlign = "left";
+    ctx.fillStyle = pktCol;
+    ctx.fillText(down ? "SCENARIO QUERY ↓" : "PAIRED BRIEF ↑", pkt.x + 14, pkt.y + 4);
+  }
+
+  // ---------- UI Sync ----------
+  function formatIst(minute) {
+    // Warmup starts 16:45 (minute 0), closure starts 17:30 (minute 45)
+    const total = 16 * 60 + 45 + Math.round(minute);
+    const hh = String(Math.floor(total / 60) % 24).padStart(2, "0");
+    const mm = String(total % 60).padStart(2, "0");
+    return `${hh}:${mm} IST`;
+  }
+
+  function updateHud(tel) {
+    document.getElementById("hud-active").textContent = tel.activeVeh.toLocaleString("en-US");
+    document.getElementById("hud-queued").textContent = tel.activeQ.toLocaleString("en-US");
+    document.getElementById("hud-spill").textContent = tel.spillHeld.toLocaleString("en-US");
+    document.getElementById("hud-hosp").textContent = tel.hospMin + " min";
+
+    document.getElementById("time-label").textContent = formatIst(state.minute);
+    const pill = document.getElementById("phase-pill");
+    if (tel.isWarmup) {
+      pill.textContent = "Warm-Up (Pre-Closure)";
+      pill.className = "phase-pill phase-warmup";
+    } else if (tel.isClosure) {
+      pill.textContent = "Closure Active";
+      pill.className = "phase-pill phase-closure";
+    } else {
+      pill.textContent = "Post-Reopen Recovery";
+      pill.className = "phase-pill phase-recovery";
+    }
+
+    const maxBar = Math.max(180, tel.closeQ);
+    document.getElementById("bar-txt-base").textContent = tel.baseQ + " veh";
+    document.getElementById("bar-txt-close").textContent = tel.closeQ + " veh";
+    document.getElementById("bar-txt-mgr").textContent = tel.mgrQ + " veh";
+    document.getElementById("bar-base").style.width = Math.max(4, (tel.baseQ / maxBar) * 100) + "%";
+    document.getElementById("bar-close").style.width = Math.max(4, (tel.closeQ / maxBar) * 100) + "%";
+    document.getElementById("bar-mgr").style.width = Math.max(4, (tel.mgrQ / maxBar) * 100) + "%";
+  }
+
+  function renderLayerSidebar() {
+    const list = document.getElementById("layer-list");
+    list.innerHTML = "";
+    [...LAYERS].reverse().forEach((layer, revIdx) => {
+      const idx = LAYERS.length - 1 - revIdx;
+      const div = document.createElement("div");
+      div.className = "layer-item" + (state.selectedLayer === idx ? " selected" : "");
+      div.innerHTML = `<div class="l-name">${layer.name}</div><div class="l-files">${layer.files}</div>`;
+      div.onclick = () => { state.selectedLayer = idx; renderLayerSidebar(); };
+      list.appendChild(div);
+    });
+    const sel = LAYERS[state.selectedLayer];
+    document.getElementById("hud-layer-name").textContent = sel.name;
+    document.getElementById("detail-title").textContent = sel.name;
+    document.getElementById("detail-desc").textContent = sel.desc;
+    document.getElementById("detail-metrics").innerHTML = sel.metrics
+      .map(([k, v]) => `<div class="kv"><span>${k}</span><strong>${v}</strong></div>`)
+      .join("");
+  }
+  renderLayerSidebar();
+
+  // ---------- Event Wiring ----------
+  function setMode(next) {
+    state.mode = next;
+    const isCity = next === "city";
+    document.getElementById("btn-mode-city").classList.toggle("active", isCity);
+    document.getElementById("btn-mode-stack").classList.toggle("active", !isCity);
+    document.getElementById("panel-city").style.display = isCity ? "block" : "none";
+    document.getElementById("panel-stack").style.display = isCity ? "none" : "block";
+    document.getElementById("hud-city").style.display = isCity ? "flex" : "none";
+    document.getElementById("hud-stack").style.display = isCity ? "none" : "flex";
+    document.getElementById("timeline-bar").style.display = isCity ? "flex" : "none";
+    document.getElementById("stack-bar").style.display = isCity ? "none" : "flex";
+    document.getElementById("hint-pill").textContent = isCity
+      ? "Drag to orbit 3D · Scroll to zoom · Click any bridge to close"
+      : "Drag to orbit 3D · Scroll to zoom · Click any layer slab to inspect";
+    if (!isCity) {
+      state.cam = { yaw: -0.62, pitch: 0.42, dist: 670, panX: 0, panY: 6 };
+    } else {
+      state.cam = { yaw: -0.68, pitch: 0.56, dist: 640, panX: 0, panY: 12 };
+    }
+  }
+  document.getElementById("btn-mode-city").onclick = () => setMode("city");
+  document.getElementById("btn-mode-stack").onclick = () => setMode("stack");
+
+  document.getElementById("btn-orbit").onclick = (e) => {
+    state.autoOrbit = !state.autoOrbit;
+    e.currentTarget.textContent = "Auto-Orbit: " + (state.autoOrbit ? "ON" : "OFF");
+    e.currentTarget.classList.toggle("active", state.autoOrbit);
+  };
+  document.getElementById("btn-reset-cam").onclick = () => {
+    state.cam = state.mode === "city"
+      ? { yaw: -0.68, pitch: 0.56, dist: 640, panX: 0, panY: 12 }
+      : { yaw: -0.62, pitch: 0.42, dist: 670, panX: 0, panY: 6 };
+  };
+  document.getElementById("btn-play").onclick = (e) => {
+    state.playing = !state.playing;
+    e.currentTarget.textContent = state.playing ? "Pause" : "Play";
+  };
+  document.getElementById("time-slider").oninput = (e) => {
+    state.playing = false;
+    document.getElementById("btn-play").textContent = "Play";
+    state.minute = Number(e.target.value);
+  };
+  document.getElementById("explode-slider").oninput = (e) => {
+    state.explode = Number(e.target.value);
+  };
+  document.getElementById("btn-pulse").onclick = () => {
+    state.pulseActive = true;
+    state.pulseTime = 0;
+  };
+  document.getElementById("demand-slider").oninput = (e) => {
+    state.demand = Number(e.target.value);
+    document.getElementById("val-demand").textContent = state.demand.toFixed(2) + "×";
+  };
+  document.getElementById("rain-slider").oninput = (e) => {
+    state.rain = Number(e.target.value);
+    document.getElementById("val-rain").textContent = state.rain + " mm/h";
+  };
+
+  document.querySelectorAll(".policy-btn").forEach(btn => {
+    btn.onclick = () => {
+      state.policy = btn.dataset.policy;
+      document.querySelectorAll(".policy-btn").forEach(b => b.className = "policy-btn");
+      btn.classList.add(
+        state.policy === "baseline" ? "active-baseline" : state.policy === "closure" ? "active-closure" : "active-managed"
+      );
+    };
+  });
+
+  function selectBridge(idx) {
+    state.closedBridge = idx;
+    if (state.policy === "baseline") {
+      document.querySelector('[data-policy="closure"]').click();
+    }
+    document.querySelectorAll(".bridge-pill").forEach((b, i) => b.classList.toggle("closed", i === idx));
+  }
+  document.querySelectorAll(".bridge-pill").forEach(b => {
+    b.onclick = () => selectBridge(Number(b.dataset.bridge));
+  });
+
+  // Mouse Orbit + Hit-testing
+  function pointInPoly(x, y, poly) {
+    let inside = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const xi = poly[i].x, yi = poly[i].y, xj = poly[j].x, yj = poly[j].y;
+      if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / ((yj - yi) || 1e-6) + xi)) inside = !inside;
+    }
+    return inside;
+  }
+
+  wrap.addEventListener("pointerdown", (e) => {
+    state.drag = { x: e.clientX, y: e.clientY, yaw: state.cam.yaw, pitch: state.cam.pitch, panX: state.cam.panX, panY: state.cam.panY, shift: e.shiftKey || e.button === 2, moved: false };
+    wrap.setPointerCapture(e.pointerId);
+  });
+  wrap.addEventListener("pointermove", (e) => {
+    const rect = wrap.getBoundingClientRect();
+    const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+    if (state.drag) {
+      const dx = e.clientX - state.drag.x, dy = e.clientY - state.drag.y;
+      if (Math.hypot(dx, dy) > 4) state.drag.moved = true;
+      if (state.drag.shift) {
+        state.cam.panX = state.drag.panX + dx;
+        state.cam.panY = state.drag.panY + dy;
+      } else {
+        state.cam.yaw = state.drag.yaw + dx * 0.007;
+        state.cam.pitch = Math.max(0.18, Math.min(1.32, state.drag.pitch + dy * 0.006));
+      }
+      return;
+    }
+    state.hoverBridge = -1;
+    state.hoverLayer = -1;
+    for (let i = state.hitRegions.length - 1; i >= 0; i--) {
+      const hr = state.hitRegions[i];
+      if (pointInPoly(mx, my, hr.poly)) {
+        if (hr.kind === "bridge") state.hoverBridge = hr.idx;
+        if (hr.kind === "layer") state.hoverLayer = hr.idx;
+        break;
+      }
+    }
+  });
+  wrap.addEventListener("pointerup", (e) => {
+    if (state.drag && !state.drag.moved) {
+      const rect = wrap.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      for (let i = state.hitRegions.length - 1; i >= 0; i--) {
+        const hr = state.hitRegions[i];
+        if (pointInPoly(mx, my, hr.poly)) {
+          if (hr.kind === "bridge") selectBridge(hr.idx);
+          if (hr.kind === "layer") { state.selectedLayer = hr.idx; renderLayerSidebar(); }
+          break;
+        }
+      }
+    }
+    state.drag = null;
+  });
+  wrap.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    state.cam.dist = Math.max(360, Math.min(1050, state.cam.dist + e.deltaY * 0.45));
+  }, { passive: false });
+  wrap.addEventListener("contextmenu", (e) => e.preventDefault());
+
+  // ---------- Main Animation Loop ----------
+  let last = performance.now();
+  function tick(now) {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+
+    if (state.autoOrbit && !state.drag) {
+      state.cam.yaw += dt * 0.14;
+    }
+    if (state.mode === "city") {
+      if (state.playing) {
+        state.minute = (state.minute + dt * 7.5) % 256;
+        document.getElementById("time-slider").value = Math.floor(state.minute);
+      }
+      const tel = computeTelemetry();
+      updateHud(tel);
+      renderCity(dt, tel);
+    } else {
+      renderStack(dt);
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

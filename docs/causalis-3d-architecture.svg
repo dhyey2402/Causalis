@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="CAUSALIS 3D Isometric Exploded Architecture Stack">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071e1a"/>
+      <stop offset="100%" stop-color="#0c2f29"/>
+    </linearGradient>
+    <linearGradient id="slabTop1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#134e4a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="slabTop2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#115e59"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="slabTop3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="slabTop4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="slabTop5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" rx="20" fill="url(#archBg)"/>
+  <rect x="1" y="1" width="1198" height="618" rx="19" fill="none" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="44" y="48" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">HOW CAUSALIS WORKS — 3D SYSTEM STACK</text>
+  <text x="44" y="72" fill="#99f6e4" font-family="IBM Plex Mono, monospace" font-size="12">From OSM Citywide Graph → Mesoscopic FIFO &amp; Spillback Engine → Executive Simulation Briefs</text>
+
+  <!-- Vertical Isometric Spine Connector -->
+  <line x1="360" y1="150" x2="360" y2="530" stroke="#5eead4" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Layer 1 (Bottom): Ahmedabad Citywide Graph -->
+  <g transform="translate(0, 415)">
+    <polygon points="150,85 360,25 570,85 360,145" fill="url(#slabTop1)" stroke="#2dd4bf" stroke-width="1.4"/>
+    <polygon points="150,85 360,145 360,163 150,103" fill="#072c28"/>
+    <polygon points="360,145 570,85 570,103 360,163" fill="#0a3b36"/>
+    <text x="360" y="90" text-anchor="middle" fill="#ecfdf5" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">1. CITYWIDE GRAPH (data/city.json)</text>
+    <text x="360" y="108" text-anchor="middle" fill="#99f6e4" font-family="IBM Plex Mono, monospace" font-size="10.5">69,541 nodes · 89,979 segments · 163,170 arcs</text>
+  </g>
+
+  <!-- Layer 2: Mesoscopic Simulation Engine -->
+  <g transform="translate(0, 325)">
+    <polygon points="150,85 360,25 570,85 360,145" fill="url(#slabTop2)" stroke="#4ade80" stroke-width="1.4"/>
+    <polygon points="150,85 360,145 360,163 150,103" fill="#0b361f"/>
+    <polygon points="360,145 570,85 570,103 360,163" fill="#104b2b"/>
+    <text x="360" y="90" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">2. MESOSCOPIC ENGINE v2.4.0 (city_engine.py)</text>
+    <text x="360" y="108" text-anchor="middle" fill="#bbf7d0" font-family="IBM Plex Mono, monospace" font-size="10.5">Turn-aware A* · FIFO headway · Queue spillback</text>
+  </g>
+
+  <!-- Layer 3: Scenario & Traffic Evidence -->
+  <g transform="translate(0, 235)">
+    <polygon points="150,85 360,25 570,85 360,145" fill="url(#slabTop3)" stroke="#38bdf8" stroke-width="1.4"/>
+    <polygon points="150,85 360,145 360,163 150,103" fill="#082f49"/>
+    <polygon points="360,145 570,85 570,103 360,163" fill="#0a3f62"/>
+    <text x="360" y="90" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">3. SCENARIO &amp; TRAFFIC EVIDENCE (city_plan.py)</text>
+    <text x="360" y="108" text-anchor="middle" fill="#bae6fd" font-family="IBM Plex Mono, monospace" font-size="10.5">IST date parser · TomTom/HERE · IST Diurnal</text>
+  </g>
+
+  <!-- Layer 4: Dual Runtime (FastAPI + Pyodide WASM) -->
+  <g transform="translate(0, 145)">
+    <polygon points="150,85 360,25 570,85 360,145" fill="url(#slabTop4)" stroke="#34d399" stroke-width="1.4"/>
+    <polygon points="150,85 360,145 360,163 150,103" fill="#062c1c"/>
+    <polygon points="360,145 570,85 570,103 360,163" fill="#0a3f28"/>
+    <text x="360" y="90" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">4. DUAL RUNTIME (api/main.py &amp; runtime/worker.js)</text>
+    <text x="360" y="108" text-anchor="middle" fill="#a7f3d0" font-family="IBM Plex Mono, monospace" font-size="10.5">FastAPI + SQLite/PG cache  |  Pyodide WASM</text>
+  </g>
+
+  <!-- Layer 5 (Top): Municipal Decision Workbench -->
+  <g transform="translate(0, 55)">
+    <polygon points="150,85 360,25 570,85 360,145" fill="url(#slabTop5)" stroke="#6ee7b7" stroke-width="1.6"/>
+    <polygon points="150,85 360,145 360,163 150,103" fill="#052e23"/>
+    <polygon points="360,145 570,85 570,103 360,163" fill="#074233"/>
+    <text x="360" y="90" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">5. MUNICIPAL WORKBENCH (Next.js 15 UI)</text>
+    <text x="360" y="108" text-anchor="middle" fill="#d1fae5" font-family="IBM Plex Mono, monospace" font-size="10.5">Interactive Map · Replay · Print/PDF · JSON</text>
+  </g>
+
+  <!-- Right-Side Detailed Callout Cards -->
+  <g transform="translate(630, 108)" font-family="Inter, Segoe UI, sans-serif">
+    <rect width="525" height="145" rx="14" fill="#052822" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="22" y="30" fill="#6ee7b7" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">PAIRED THREE-POLICY EVALUATION (IDENTICAL SEEDED DEMAND)</text>
+
+    <g transform="translate(22, 48)">
+      <rect width="150" height="76" rx="8" fill="#064e3b" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="12" y="24" fill="#ecfdf5" font-size="12.5" font-weight="700">1. Open Baseline</text>
+      <text x="12" y="43" fill="#a7f3d0" font-size="11">Reference flow &amp;</text>
+      <text x="12" y="58" fill="#a7f3d0" font-size="11">hospital access times</text>
+    </g>
+    <g transform="translate(186, 48)">
+      <rect width="150" height="76" rx="8" fill="#431407" stroke="#fb923c" stroke-opacity="0.6"/>
+      <text x="12" y="24" fill="#ffedd5" font-size="12.5" font-weight="700">2. Ordinary Closure</text>
+      <text x="12" y="43" fill="#fed7aa" font-size="11">Physical spillback &amp;</text>
+      <text x="12" y="58" fill="#fed7aa" font-size="11">10-min detour rerouting</text>
+    </g>
+    <g transform="translate(350, 48)">
+      <rect width="153" height="76" rx="8" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.6"/>
+      <text x="12" y="24" fill="#e0f2fe" font-size="12.5" font-weight="700">3. Managed Diversion</text>
+      <text x="12" y="43" fill="#bae6fd" font-size="11">Guided compliance &amp;</text>
+      <text x="12" y="58" fill="#bae6fd" font-size="11">junction capacity shift</text>
+    </g>
+  </g>
+
+  <g transform="translate(630, 274)" font-family="Inter, Segoe UI, sans-serif">
+    <rect width="525" height="146" rx="14" fill="#052822" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="22" y="30" fill="#6ee7b7" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">PHYSICAL SIMULATION MECHANICS (NO BLACK-BOX CLAIMS)</text>
+    <text x="22" y="56" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Simulation Horizon:</tspan> 45m warm-up + closure window + 90m recovery</text>
+    <text x="22" y="79" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Upstream Spillback:</tspan> Queue storage 140 veh/lane-km (min 3); blocks transfers</text>
+    <text x="22" y="102" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Subnetwork Extraction:</tspan> Dynamic corridor + detour envelope + background load</text>
+    <text x="22" y="125" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Honest Exposure Audit:</tspan> Counts actual baseline users entering closed direction</text>
+  </g>
+
+  <g transform="translate(630, 440)" font-family="Inter, Segoe UI, sans-serif">
+    <rect width="525" height="128" rx="14" fill="#052822" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="22" y="30" fill="#6ee7b7" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">MUNICIPAL DELIVERABLES &amp; PROVENANCE</text>
+    <text x="22" y="56" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Interactive 3D &amp; 2D Replay:</tspan> Minute-by-minute queue &amp; diversion telemetry</text>
+    <text x="22" y="79" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Executive Print / PDF Brief:</tspan> Policy table, hospital access, limitations</text>
+    <text x="22" y="102" fill="#e2e8f0" font-size="12.5">• <tspan font-weight="700" fill="#ffffff">Exact Repeatability:</tspan> SHA-256 config + graph + model hashing in SQLite/PG</text>
+  </g>
+</svg>
