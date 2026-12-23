@@ -1,0 +1,15 @@
+{
+  "runtime": "Pyodide 0.28.3, Node v24.24.0",
+  "python_version": "3.13.2 (main, Sep 22 2025, 12:14:53) [Clang 21.0.0git (https:/github.com/llvm/llvm-project 2f05451198e2f222ec66cec489",
+  "results": [
+    {
+      "scenario": "subhash-bridge-2025-12-04",
+      "run_id": "run_07ad72cda53f4c181101",
+      "policies": 3,
+      "frames": 129,
+      "subnetwork_links": 871,
+      "exact_match": true,
+      "elapsed_seconds": 34.42
+    }
+  ]
+}

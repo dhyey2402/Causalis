@@ -1,0 +1,26 @@
+{
+  "dataset_version": "ahm-amc-2016-osm-2026",
+  "source": "OpenStreetMap France Gujarat PBF + DataMeet Ahmedabad Wards (2016)",
+  "source_url": "https://download.openstreetmap.fr/extracts/asia/india/gujarat.osm.pbf",
+  "osm_replication_timestamp": "2026-11-25T00:24:04Z",
+  "osm_replication_sequence": "7387194",
+  "regional_pbf_sha256": "0774e84325c9b16782ada790c19309178e201b8af943276bfa50ac9b62cb0bc9",
+  "regional_pbf_bytes": 74803824,
+  "excerpt": "osm-ahmedabad.json.gz",
+  "excerpt_sha256": "2084d16a6660e4c48f4089c3cecbb050feb610f152d93be6030af294915b0a6b",
+  "excerpt_bytes": 3571623,
+  "excerpt_node_count": 199606,
+  "excerpt_way_count": 40062,
+  "boundary": {
+    "source": "DataMeet Municipal Spatial Data (Ahmedabad/Wards.geojson)",
+    "source_url": "https://github.com/datameet/Municipal_Spatial_Data/blob/master/Ahmedabad/Wards.geojson",
+    "license": "CC BY 4.0",
+    "vintage": "2016-08-12 (48-ward pre-2020 AMC boundary)",
+    "area_km2": 438.57,
+    "buffer_deg": 0.038,
+    "buffer_km_approx": 4.0,
+    "boundary_uncertainty": "Does not include the June 2020 AMC expansion (Bopal-Ghuma and parts of Chiloda-Naroda, ~39 km2). The 4 km routing buffer ensures those expanded corridors remain routable."
+  },
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0); AMC Ward Boundaries © DataMeet India Community (CC BY 4.0)",
+  "license": "ODbL 1.0 (OSM) + CC BY 4.0 (DataMeet Wards)"
+}

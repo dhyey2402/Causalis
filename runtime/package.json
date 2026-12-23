@@ -1,0 +1,9 @@
+{
+  "name": "causalis-portable-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned WebAssembly CPython runtime for the Causalis model",
+  "dependencies": {
+    "pyodide": "0.28.3"
+  }
+}

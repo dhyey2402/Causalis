@@ -1,0 +1,43 @@
+{
+  "scope": "Central Sabarmati corridor, Ahmedabad, Gujarat, India",
+  "bbox_lon_lat": [72.538, 23.005, 72.606, 23.046],
+  "water_area_way": 29350057,
+  "water_line_way": 164775725,
+  "excluded_pedestrian_way": 1054164725,
+  "crossings": [
+    {"id": "nehru_bridge", "name": "Nehru Bridge", "aliases": ["Nehru", "Bridge A", "bridge_a"], "ways": [326969598, 326969599], "selectable": true},
+    {"id": "gandhi_bridge", "name": "Gandhi Bridge", "aliases": ["Gandhi", "Gandhi Pul", "Bridge B", "bridge_b", "north crossing"], "ways": [29376203, 166954436], "selectable": true},
+    {"id": "sardar_bridge", "name": "Sardar Bridge", "aliases": ["Sardar", "Sardar Patel Bridge", "Bridge C", "bridge_c", "south crossing"], "ways": [140028906, 142748770], "selectable": true},
+    {"id": "ellis_bridge", "name": "Swami Vivekananda Bridge (Ellis)", "aliases": ["Ellis Bridge", "Swami Vivekananda Bridge"], "ways": [29376004, 172926521], "selectable": false}
+  ],
+  "anchors": [
+    {"id":"navrangpura","name":"Navrangpura","place_node":1868642126,"kind":"district","population":3200,"evac_origin":true},
+    {"id":"ambawadi","name":"Ambawadi","place_node":4487963613,"kind":"district","population":2400},
+    {"id":"paldi","name":"Paldi","place_node":1559491365,"kind":"district","population":3500,"evac_origin":true},
+    {"id":"kochrab","name":"Kochrab","place_node":4488561154,"kind":"district","population":2600,"evac_origin":true},
+    {"id":"shahpur","name":"Sahpur Chakla","place_node":4483471999,"kind":"district","population":3100},
+    {"id":"jamalpur","name":"Jamalpur","place_node":3333409840,"kind":"district","population":3300},
+    {"id":"manek_chowk","name":"Manek Chowk","place_node":4486513046,"kind":"district","population":2800,"employment":3000},
+    {"id":"dariyapur","name":"Dariyapur","place_node":4486851843,"kind":"district","population":2500},
+    {"id":"gita_mandir","name":"Gita Mandir","place_node":3333538371,"kind":"district","population":2100},
+    {"id":"vs_access","name":"V.S. Hospital campus access","facility_way":317356791,"kind":"hospital"},
+    {"id":"jubilee_access","name":"Victoria Jubilee Hospital access","facility_way":332262395,"kind":"hospital"},
+    {"id":"west_base","name":"West exercise base","sample_lon_lat":[72.5579,23.0287],"kind":"depot"},
+    {"id":"east_base","name":"East exercise base","sample_lon_lat":[72.5848,23.0292],"kind":"depot"},
+    {"id":"north_shelter","name":"North exercise shelter","sample_lon_lat":[72.5857,23.0368],"kind":"shelter"},
+    {"id":"south_shelter","name":"South exercise shelter","sample_lon_lat":[72.5915,23.0118],"kind":"shelter"}
+  ],
+  "fleet": ["west_base","east_base","east_base","west_base"],
+  "staging_node": "kochrab",
+  "detour_multiplier": 1.35,
+  "operational_parameters": {
+    "class_profiles": {
+      "primary":[38,8,0.30], "secondary":[34,7,0.35], "tertiary":[30,6,0.42],
+      "unclassified":[24,5,0.48], "residential":[22,4.5,0.50], "living_street":[18,4,0.55],
+      "river_crossing":[36,4.5,0.32]
+    },
+    "profile_columns":["assumed_dry_km_h","assumed_vehicle_entries_per_minute_per_direction","assumed_rain_exposure_fraction"],
+    "exercise_disruption_thresholds_mm_h":[55,72],
+    "interpretation":"Scenario parameters are illustrative. Weights, demand, fleet, staging, shelters, entry capacity, free-flow speed, rain effects and cutoffs are uncalibrated exercise inputs."
+  }
+}

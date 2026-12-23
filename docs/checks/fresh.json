@@ -1,0 +1,674 @@
+[
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_52385_8385932360_8385932367"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_8385932360",
+   "od_dest_id": "n_8385932367",
+   "seed": 949672,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_38790_6369615903_11158382958"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6369615903",
+   "od_dest_id": "n_11158382958",
+   "seed": 225524,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_54502_8386756638_14379779519"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_8386756638",
+   "od_dest_id": "n_14379779519",
+   "seed": 332414,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_61850_9168972947_9168972948"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9168972947",
+   "od_dest_id": "n_9168972948",
+   "seed": 330959,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_88836_12913614481_12913614493"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_12913614481",
+   "od_dest_id": "n_12913614493",
+   "seed": 40248,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_60434_8404250746_8404250761"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_8404250746",
+   "od_dest_id": "n_8404250761",
+   "seed": 312292,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_66589_9824758687_13244764959"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9824758687",
+   "od_dest_id": "n_13244764959",
+   "seed": 669680,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_22996_4235544360_4235544387"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4235544360",
+   "od_dest_id": "n_4235544387",
+   "seed": 635886,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_31022_5629046014_11061448407"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5629046014",
+   "od_dest_id": "n_11061448407",
+   "seed": 165363,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_7090_1794215520_11726438816"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1794215520",
+   "od_dest_id": "n_11726438816",
+   "seed": 35829,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_30114_5423937311_8399218567"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5423937311",
+   "od_dest_id": "n_8399218567",
+   "seed": 134995,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_66304_9824741472_11715967187"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9824741472",
+   "od_dest_id": "n_11715967187",
+   "seed": 248980,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_27758_4660498941_4660498943"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4660498941",
+   "od_dest_id": "n_4660498943",
+   "seed": 940599,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_21322_4012436683_6362513379"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4012436683",
+   "od_dest_id": "n_6362513379",
+   "seed": 826151,
+   "duration_min": 60,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_46813_7085406179_10223235298"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_7085406179",
+   "od_dest_id": "n_10223235298",
+   "seed": 575394,
+   "duration_min": 60,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_23308_4240986898_6375689877"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4240986898",
+   "od_dest_id": "n_6375689877",
+   "seed": 147930,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_73532_11088674220_11088674222"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11088674220",
+   "od_dest_id": "n_11088674222",
+   "seed": 508884,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_61498_8407660550_8407660556"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_8407660550",
+   "od_dest_id": "n_8407660556",
+   "seed": 364105,
+   "duration_min": 60,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Gayatri Dairy Road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_3345_440375528_14182532901"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_440375528",
+   "od_dest_id": "n_14182532901",
+   "seed": 240697,
+   "duration_min": 60,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_17108_3379600490_9651746134"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_3379600490",
+   "od_dest_id": "n_9651746134",
+   "seed": 113033,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_77472_11335450192_11817804128"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11335450192",
+   "od_dest_id": "n_11817804128",
+   "seed": 637530,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_63252_9182350927_9182350928"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9182350927",
+   "od_dest_id": "n_9182350928",
+   "seed": 621517,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_63286_9182350979_9182350984"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9182350979",
+   "od_dest_id": "n_9182350984",
+   "seed": 108298,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_26236_4486302416_12108198031"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4486302416",
+   "od_dest_id": "n_12108198031",
+   "seed": 16184,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_67260_9840325942_11689938549"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_9840325942",
+   "od_dest_id": "n_11689938549",
+   "seed": 704802,
+   "duration_min": 60,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_58998_8397508090_11064519923"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_8397508090",
+   "od_dest_id": "n_11064519923",
+   "seed": 639894,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "MK Gandhi Marg",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_83461_11743189974_11743177367"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11743189974",
+   "od_dest_id": "n_11743177367",
+   "seed": 491272,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_4504_1837613726_831315617"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1837613726",
+   "od_dest_id": "n_831315617",
+   "seed": 105081,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Sardar Patel Stadium Road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "16:20",
+   "closed_link_ids": [
+    "e_7172_1794354778_1794360171"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1794354778",
+   "od_dest_id": "n_1794360171",
+   "seed": 680497,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 25
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_27230_4493987783_5884314589"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4493987783",
+   "od_dest_id": "n_5884314589",
+   "seed": 702777,
+   "duration_min": 30,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "23:30",
+   "closed_link_ids": [
+    "e_77814_11508083082_11508083090"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11508083082",
+   "od_dest_id": "n_11508083090",
+   "seed": 924203,
+   "duration_min": 60,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ },
+ {
+  "sample": "holdout",
+  "area": "Unnamed road",
+  "config": {
+   "closure_date": "2026-12-16",
+   "start_time_ist": "08:10",
+   "closed_link_ids": [
+    "e_79185_11681573189_11681573191"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11681573189",
+   "od_dest_id": "n_11681573191",
+   "seed": 365825,
+   "duration_min": 120,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "demand_scale": 1,
+   "traffic_provider": "modeled",
+   "rain_mm_h": 0
+  }
+ }
+]

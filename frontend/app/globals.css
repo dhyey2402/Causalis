@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+body {
+  font-family: "Inter Variable", Inter, system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--mono);
+}
+#brief{display:none}
+@media print{
+ @page{size:A4;margin:12mm}
+ body:has(#brief),body:has(#brief)>div{min-height:0!important;height:auto!important;background:white!important}
+ body:has(#brief) *:has(> #brief)>:not(#brief){display:none!important}
+ #brief{display:block;color:#173d37;background:white;font:10pt/1.34 Arial,sans-serif;print-color-adjust:exact}
+ #brief h1{font-size:21pt;font-weight:700;border-top:4px solid #065f46;padding-top:10px}
+ #brief h2{font-size:13pt;font-weight:bold;margin:18px 0 8px}
+ #brief p{margin:9px 0}
+ #brief table{width:100%}
+ #brief th,#brief td{border-bottom:1px solid #acc5bc;padding:8px 6px;text-align:right}
+ #brief th:first-child,#brief td:first-child{text-align:left}
+ #brief th{background:#064e3b;color:white}
+ #brief tr,#brief p{break-inside:avoid}
+}

@@ -1,0 +1,2306 @@
+[
+ {
+  "sample": "results",
+  "area": "45 Isanpur",
+  "config": {
+   "closed_link_ids": [
+    "e_11083_1836189402_1836189408"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_1836189402",
+   "od_dest_id": "n_1836189408",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7534,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "46 Lambha",
+  "config": {
+   "closed_link_ids": [
+    "e_27001_4488303676_9824769419"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4488303676",
+   "od_dest_id": "n_9824769419",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7533,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 92,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "47 Vatva",
+  "config": {
+   "closed_link_ids": [
+    "e_68008_9840445737_9840445745"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9840445737",
+   "od_dest_id": "n_9840445745",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "18:15",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7532,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "44 Khokhra",
+  "config": {
+   "closed_link_ids": [
+    "e_44646_6880337885_12116347347"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6880337885",
+   "od_dest_id": "n_12116347347",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7535,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "48 Ramol Hathijan",
+  "config": {
+   "closed_link_ids": [
+    "e_80362_11693538812_11693538813"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_11693538812",
+   "od_dest_id": "n_11693538813",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7531,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 304,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "43 Bhaipura Hatkeshwar",
+  "config": {
+   "closed_link_ids": [
+    "e_31167_5679850628_11693193403"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5679850628",
+   "od_dest_id": "n_11693193403",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7536,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "41 Vastral",
+  "config": {
+   "closed_link_ids": [
+    "e_23412_4240987091_11011890868"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4240987091",
+   "od_dest_id": "n_11011890868",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "18:15",
+   "duration_min": 30,
+   "rain_mm_h": 15,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7538,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "38 Gomtipur",
+  "config": {
+   "closed_link_ids": [
+    "e_63404_9182406068_9182483117"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9182406068",
+   "od_dest_id": "n_9182483117",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 30,
+   "rain_mm_h": 15,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7541,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "40 Odhav",
+  "config": {
+   "closed_link_ids": [
+    "e_11884_5720086599_1839700463"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5720086599",
+   "od_dest_id": "n_1839700463",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7539,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 446,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "37 Maninagar",
+  "config": {
+   "closed_link_ids": [
+    "e_48786_7843113585_9882800455"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_7843113585",
+   "od_dest_id": "n_9882800455",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "07:45",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7542,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 289,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "39 Amraiwadi",
+  "config": {
+   "closed_link_ids": [
+    "e_10445_1835234423_6375355440"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_1835234423",
+   "od_dest_id": "n_6375355440",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7540,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 82,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "35 Baherampura",
+  "config": {
+   "closed_link_ids": [
+    "e_70784_11013634666_12086603562"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11013634666",
+   "od_dest_id": "n_12086603562",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7544,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 24,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "34 Maktampura",
+  "config": {
+   "closed_link_ids": [
+    "e_70624_11009510036_11009583085"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11009510036",
+   "od_dest_id": "n_11009583085",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7545,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "33 Sarkhej",
+  "config": {
+   "closed_link_ids": [
+    "e_43907_11586548790_6865994477"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_11586548790",
+   "od_dest_id": "n_6865994477",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "07:45",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7546,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 409,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "32 Vejalpur",
+  "config": {
+   "closed_link_ids": [
+    "e_1879_1877234617_429417829"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1877234617",
+   "od_dest_id": "n_429417829",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7547,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 144,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "31 Vasna",
+  "config": {
+   "closed_link_ids": [
+    "e_29648_5326882801_5326882804"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5326882801",
+   "od_dest_id": "n_5326882804",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7548,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "42 Indrapuri",
+  "config": {
+   "closed_link_ids": [
+    "e_80514_11696326970_14173692033"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_11696326970",
+   "od_dest_id": "n_14173692033",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "22:20",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7537,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 296,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "29 Jamalpur",
+  "config": {
+   "closed_link_ids": [
+    "e_33454_5708293102_11268573295"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5708293102",
+   "od_dest_id": "n_11268573295",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7550,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 87,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "27 Saraspur-Rakhiyal",
+  "config": {
+   "closed_link_ids": [
+    "e_4615_983266381_7093045620"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_983266381",
+   "od_dest_id": "n_7093045620",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "18:15",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7552,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 426,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "26 Bapunagar",
+  "config": {
+   "closed_link_ids": [
+    "e_22791_4235486419_4235486470"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4235486419",
+   "od_dest_id": "n_4235486470",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7553,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "25 Viratnagar",
+  "config": {
+   "closed_link_ids": [
+    "e_83457_11743130040_11743130041"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11743130040",
+   "od_dest_id": "n_11743130041",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7554,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "24 Nikol",
+  "config": {
+   "closed_link_ids": [
+    "e_44749_6880613507_10291209511"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_6880613507",
+   "od_dest_id": "n_10291209511",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "18:15",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7555,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "23 Thakkarbapanagar",
+  "config": {
+   "closed_link_ids": [
+    "e_77964_11521423742_11521423743"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11521423742",
+   "od_dest_id": "n_11521423743",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 35,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7556,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "22 India Colony",
+  "config": {
+   "closed_link_ids": [
+    "e_81047_11697296156_11697296144"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11697296156",
+   "od_dest_id": "n_11697296144",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7557,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 451,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "21 Dariyapur",
+  "config": {
+   "closed_link_ids": [
+    "e_16575_3343692909_3893251900"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_3343692909",
+   "od_dest_id": "n_3893251900",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7558,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 224,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "30 Paldi",
+  "config": {
+   "closed_link_ids": [
+    "e_365_323122971_323122969"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_323122971",
+   "od_dest_id": "n_323122969",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7549,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 1351,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "36 Danilimda",
+  "config": {
+   "closed_link_ids": [
+    "e_6072_11726787254_1786068539"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_11726787254",
+   "od_dest_id": "n_1786068539",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 15,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7543,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 1494,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "19 Bodakdev",
+  "config": {
+   "closed_link_ids": [
+    "e_46429_7081581393_11696854546"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_7081581393",
+   "od_dest_id": "n_11696854546",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7560,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "20 Jodhpur",
+  "config": {
+   "closed_link_ids": [
+    "e_63922_11675121128_9318855262"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11675121128",
+   "od_dest_id": "n_9318855262",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "18:15",
+   "duration_min": 120,
+   "rain_mm_h": 35,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7559,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 901,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "28 Khadia",
+  "config": {
+   "closed_link_ids": [
+    "e_11639_2592386025_1837676256"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_2592386025",
+   "od_dest_id": "n_1837676256",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 35,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7551,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 721,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "17 Shahpur",
+  "config": {
+   "closed_link_ids": [
+    "e_13889_1909857379_3289950707"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1909857379",
+   "od_dest_id": "n_3289950707",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "07:45",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7562,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "16 Shahibag",
+  "config": {
+   "closed_link_ids": [
+    "e_9831_11809204103_1832893207"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11809204103",
+   "od_dest_id": "n_1832893207",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 35,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7563,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 41,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "13 Saijpur Bogha",
+  "config": {
+   "closed_link_ids": [
+    "e_87913_12573394549_12573394550"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_12573394549",
+   "od_dest_id": "n_12573394550",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7566,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "18 Navrangpura",
+  "config": {
+   "closed_link_ids": [
+    "e_7687_1795587602_1795587579"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_1795587602",
+   "od_dest_id": "n_1795587579",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7561,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 386,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "15 Asarwa",
+  "config": {
+   "closed_link_ids": [
+    "e_87445_12169867790_12169867791"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_12169867790",
+   "od_dest_id": "n_12169867791",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "07:45",
+   "duration_min": 120,
+   "rain_mm_h": 15,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7564,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 520,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "12 Naroda",
+  "config": {
+   "closed_link_ids": [
+    "e_64839_9732507952_9732507955"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_9732507952",
+   "od_dest_id": "n_9732507955",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "18:15",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7567,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 281,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "10 S.P.Stadium",
+  "config": {
+   "closed_link_ids": [
+    "e_6464_1789933287_6383108039"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1789933287",
+   "od_dest_id": "n_6383108039",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "07:45",
+   "duration_min": 60,
+   "rain_mm_h": 35,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7569,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 127,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "14 Kubernagr",
+  "config": {
+   "closed_link_ids": [
+    "e_73883_11096462731_11726818440"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11096462731",
+   "od_dest_id": "n_11726818440",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "18:15",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7565,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 854,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "09 Naranpura",
+  "config": {
+   "closed_link_ids": [
+    "e_82232_11726437963_11726437967"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_11726437963",
+   "od_dest_id": "n_11726437967",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7570,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 88,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "11 Sardarnagar",
+  "config": {
+   "closed_link_ids": [
+    "e_40748_6380411208_6380411211"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6380411208",
+   "od_dest_id": "n_6380411211",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7568,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "07 Ghatlodia",
+  "config": {
+   "closed_link_ids": [
+    "e_75558_11152325447_11152325448"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11152325447",
+   "od_dest_id": "n_11152325448",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "18:15",
+   "duration_min": 30,
+   "rain_mm_h": 35,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7572,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "08 Thaltej",
+  "config": {
+   "closed_link_ids": [
+    "e_8976_1828608581_1828608554"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1828608581",
+   "od_dest_id": "n_1828608554",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 120,
+   "rain_mm_h": 35,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7571,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 367,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "06 New Wadaj",
+  "config": {
+   "closed_link_ids": [
+    "e_6994_1793130703_1793130704"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_1793130703",
+   "od_dest_id": "n_1793130704",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7573,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 119,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "05 Ranip",
+  "config": {
+   "closed_link_ids": [
+    "e_27644_4590670741_4590670743"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4590670741",
+   "od_dest_id": "n_4590670743",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "13:10",
+   "duration_min": 60,
+   "rain_mm_h": 15,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7574,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "04 Sabarmati",
+  "config": {
+   "closed_link_ids": [
+    "e_30092_5423937301_8399225329"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5423937301",
+   "od_dest_id": "n_8399225329",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "13:10",
+   "duration_min": 30,
+   "rain_mm_h": 35,
+   "demand_scale": 0.75,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7575,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 106,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "01 Gota",
+  "config": {
+   "closed_link_ids": [
+    "e_89040_13568801524_13568801525"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_13568801524",
+   "od_dest_id": "n_13568801525",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "22:20",
+   "duration_min": 30,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7578,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "results",
+  "area": "03 Chandkheda",
+  "config": {
+   "closed_link_ids": [
+    "e_28083_4662283962_8407550163"
+   ],
+   "direction": "a_to_b",
+   "od_origin_id": "n_4662283962",
+   "od_dest_id": "n_8407550163",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "18:15",
+   "duration_min": 60,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7576,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 23,
+  "old_unchanged": false
+ },
+ {
+  "sample": "results",
+  "area": "02 Chandlodia",
+  "config": {
+   "closed_link_ids": [
+    "e_26929_6025931208_4488246680"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6025931208",
+   "od_dest_id": "n_4488246680",
+   "closure_date": "2026-12-13",
+   "start_time_ist": "22:20",
+   "duration_min": 30,
+   "rain_mm_h": 35,
+   "demand_scale": 1.25,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 7577,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 57,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "46 LAMBHA",
+  "config": {
+   "closed_link_ids": [
+    "e_27231_4493988592_11254428026"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4493988592",
+   "od_dest_id": "n_11254428026",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 98,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "48 RAMOL HATHIJAN",
+  "config": {
+   "closed_link_ids": [
+    "e_67175_9840321383_9840321385"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9840321383",
+   "od_dest_id": "n_9840321385",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 344,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "45 ISANPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_11025_1836183340_11721762297"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1836183340",
+   "od_dest_id": "n_11721762297",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 20,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "47 VATVA",
+  "config": {
+   "closed_link_ids": [
+    "e_67439_9840358434_9840358436"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9840358434",
+   "od_dest_id": "n_9840358436",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 307,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "43 BHAIPURA HATKESHWAR",
+  "config": {
+   "closed_link_ids": [
+    "e_75701_11160277251_11160277252"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11160277251",
+   "od_dest_id": "n_11160277252",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "44 KHOKHRA",
+  "config": {
+   "closed_link_ids": [
+    "e_3692_440413217_4486822126"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_440413217",
+   "od_dest_id": "n_4486822126",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 507,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "42 INDRAPURI",
+  "config": {
+   "closed_link_ids": [
+    "e_23706_6367624629_4241101521"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6367624629",
+   "od_dest_id": "n_4241101521",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 659,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "38 GOMTIPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_4647_983266644_9182406099"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_983266644",
+   "od_dest_id": "n_9182406099",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "40 ODHAV",
+  "config": {
+   "closed_link_ids": [
+    "e_72461_11066260298_11066260300"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11066260298",
+   "od_dest_id": "n_11066260300",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "41 VASTRAL",
+  "config": {
+   "closed_link_ids": [
+    "e_68817_9911048752_11082784358"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9911048752",
+   "od_dest_id": "n_11082784358",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "37 MANINAGAR",
+  "config": {
+   "closed_link_ids": [
+    "e_17611_3421255318_6375354761"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_3421255318",
+   "od_dest_id": "n_6375354761",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 994,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "39 AMRAIWADI",
+  "config": {
+   "closed_link_ids": [
+    "e_39922_6375355806_6375355807"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6375355806",
+   "od_dest_id": "n_6375355807",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "35 BAHERAMPURA",
+  "config": {
+   "closed_link_ids": [
+    "e_28722_4680303611_11283312767"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4680303611",
+   "od_dest_id": "n_11283312767",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "34 MAKTAMPURA",
+  "config": {
+   "closed_link_ids": [
+    "e_89113_13942595251_13942595252"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_13942595251",
+   "od_dest_id": "n_13942595252",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "36 DANILIMDA",
+  "config": {
+   "closed_link_ids": [
+    "e_11507_1837577819_5692938515"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1837577819",
+   "od_dest_id": "n_5692938515",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 1318,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "31 VASNA",
+  "config": {
+   "closed_link_ids": [
+    "e_71930_11056544677_11056571418"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11056544677",
+   "od_dest_id": "n_11056571418",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "30 PALDI",
+  "config": {
+   "closed_link_ids": [
+    "e_64193_9570340595_13333089887"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9570340595",
+   "od_dest_id": "n_13333089887",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "29 JAMALPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_47565_7090419706_7090419711"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_7090419706",
+   "od_dest_id": "n_7090419711",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "32 VEJALPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_47335_7087431966_11098806122"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_7087431966",
+   "od_dest_id": "n_11098806122",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 661,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "27 SARASPUR-RAKHIYAL",
+  "config": {
+   "closed_link_ids": [
+    "e_86443_12086650064_12086650061"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_12086650064",
+   "od_dest_id": "n_12086650061",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 574,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "25 VIRATNAGAR",
+  "config": {
+   "closed_link_ids": [
+    "e_8100_1806056045_9182380113"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1806056045",
+   "od_dest_id": "n_9182380113",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "33 SARKHEJ",
+  "config": {
+   "closed_link_ids": [
+    "e_75729_11162809679_11162809682"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11162809679",
+   "od_dest_id": "n_11162809682",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 641,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "26 BAPUNAGAR",
+  "config": {
+   "closed_link_ids": [
+    "e_22960_4235544336_4235544381"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4235544336",
+   "od_dest_id": "n_4235544381",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "24 NIKOL",
+  "config": {
+   "closed_link_ids": [
+    "e_13563_1877511844_5728333285"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1877511844",
+   "od_dest_id": "n_5728333285",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "22 INDIA COLONY",
+  "config": {
+   "closed_link_ids": [
+    "e_42061_6380774262_6380774263"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6380774262",
+   "od_dest_id": "n_6380774263",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "28 KHADIA",
+  "config": {
+   "closed_link_ids": [
+    "e_408_323126882_7093045600"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_323126882",
+   "od_dest_id": "n_7093045600",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 1445,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "21 DARIYAPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_21198_3893252063_5178250594"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_3893252063",
+   "od_dest_id": "n_5178250594",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "19 BODAKDEV",
+  "config": {
+   "closed_link_ids": [
+    "e_12404_1854073907_5424445826"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1854073907",
+   "od_dest_id": "n_5424445826",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 14,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "23 THAKKARBAPANAGAR",
+  "config": {
+   "closed_link_ids": [
+    "e_69264_11250638720_10202113792"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11250638720",
+   "od_dest_id": "n_10202113792",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 614,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "18 NAVRANGPURA",
+  "config": {
+   "closed_link_ids": [
+    "e_14995_3298279734_11676288376"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_3298279734",
+   "od_dest_id": "n_11676288376",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "17 SHAHPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_14142_1967251486_3893292511"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1967251486",
+   "od_dest_id": "n_3893292511",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "15 ASARWA",
+  "config": {
+   "closed_link_ids": [
+    "e_9978_1834955365_1834955352"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1834955365",
+   "od_dest_id": "n_1834955352",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 830,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "14 KUBERNAGR",
+  "config": {
+   "closed_link_ids": [
+    "e_41713_6380767355_6380767393"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6380767355",
+   "od_dest_id": "n_6380767393",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 655,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "20 JODHPUR",
+  "config": {
+   "closed_link_ids": [
+    "e_48431_7230751344_9886328939"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_7230751344",
+   "od_dest_id": "n_9886328939",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "16 SHAHIBAG",
+  "config": {
+   "closed_link_ids": [
+    "e_68407_9873800731_11158312661"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_9873800731",
+   "od_dest_id": "n_11158312661",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "13 SAIJPUR BOGHA",
+  "config": {
+   "closed_link_ids": [
+    "e_34618_5724595228_11082370919"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5724595228",
+   "od_dest_id": "n_11082370919",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "12 NARODA",
+  "config": {
+   "closed_link_ids": [
+    "e_25757_11726898686_4483298703"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11726898686",
+   "od_dest_id": "n_4483298703",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 432,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "11 SARDARNAGAR",
+  "config": {
+   "closed_link_ids": [
+    "e_22422_4235442887_4235443027"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4235442887",
+   "od_dest_id": "n_4235443027",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "09 NARANPURA",
+  "config": {
+   "closed_link_ids": [
+    "e_1104_1830794208_429001520"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1830794208",
+   "od_dest_id": "n_429001520",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 44,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "08 THALTEJ",
+  "config": {
+   "closed_link_ids": [
+    "e_18323_3472529595_3472548593"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_3472529595",
+   "od_dest_id": "n_3472548593",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "10 S.P.STADIUM",
+  "config": {
+   "closed_link_ids": [
+    "e_8483_1812556503_1812556546"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1812556503",
+   "od_dest_id": "n_1812556546",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 394,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "06 NEW WADAJ",
+  "config": {
+   "closed_link_ids": [
+    "e_8370_1812474550_11730452021"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_1812474550",
+   "od_dest_id": "n_11730452021",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 566,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "05 RANIP",
+  "config": {
+   "closed_link_ids": [
+    "e_29364_5239600010_5239600013"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_5239600010",
+   "od_dest_id": "n_5239600013",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "02 CHANDLODIA",
+  "config": {
+   "closed_link_ids": [
+    "e_85118_11786289384_11786289385"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_11786289384",
+   "od_dest_id": "n_11786289385",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "03 CHANDKHEDA",
+  "config": {
+   "closed_link_ids": [
+    "e_37397_6347082010_8393573697"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6347082010",
+   "od_dest_id": "n_8393573697",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "04 SABARMATI",
+  "config": {
+   "closed_link_ids": [
+    "e_37881_6361745325_6361745343"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_6361745325",
+   "od_dest_id": "n_6361745343",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 211,
+  "old_unchanged": false
+ },
+ {
+  "sample": "wards",
+  "area": "01 GOTA",
+  "config": {
+   "closed_link_ids": [
+    "e_24438_4300230114_6362033507"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_4300230114",
+   "od_dest_id": "n_6362033507",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 0,
+  "old_unchanged": true
+ },
+ {
+  "sample": "wards",
+  "area": "07 GHATLODIA",
+  "config": {
+   "closed_link_ids": [
+    "e_645_325098145_11726715697"
+   ],
+   "direction": "both",
+   "od_origin_id": "n_325098145",
+   "od_dest_id": "n_11726715697",
+   "closure_date": "2026-12-14",
+   "start_time_ist": "17:30",
+   "duration_min": 120,
+   "rain_mm_h": 0,
+   "demand_scale": 1,
+   "warmup_min": 20,
+   "recovery_min": 45,
+   "seed": 42871,
+   "replications": 1,
+   "traffic_provider": "modeled"
+  },
+  "old_users": 1490,
+  "old_unchanged": false
+ }
+]

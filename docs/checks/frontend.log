@@ -1,0 +1,62 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> causalis-workbench@1.0.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+✔ spatial grid resolves clicked road segments cleanly (2.314953ms)
+✔ direction bearing and valid directions distinguish one-way vs two-way roads (1.841734ms)
+✔ alias search and junction-to-junction stretch resolution work across city graph (1.519608ms)
+✔ selection and warmup never imply an active restriction (1.677892ms)
+✔ only a closed link in an intervention gets barricades (15.163791ms)
+✔ counts import and clear (2.535239ms)
+✔ bad inputs are rejected (4.66248ms)
+✔ relative activity weights (0.671006ms)
+✔ durations, deltas and absent measurements (1.956297ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1064.60286
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> causalis-workbench@1.0.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> causalis-workbench@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+   - Experiments (use with caution):
+     · cpus: 2
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 5.9s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ ✓ Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...
+   Exporting (0/2) ...
+ ✓ Exporting (2/2)
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    26.3 kB         129 kB
+└ ○ /_not-found                            989 B         103 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/133-a5a4b6e426b73de0.js       46.2 kB
+  ├ chunks/2d806c92-c8acdec67c8b44d4.js  54.2 kB
+  └ other shared chunks (total)           1.9 kB
+
+
+○  (Static)  prerendered as static content
+
+Prepared 62.2 MiB in /tmp/next/Causalis_AI/dist

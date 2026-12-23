@@ -1,0 +1,31 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: causalis
+      POSTGRES_DB: causalis
+      POSTGRES_PASSWORD: ${CAUSALIS_DB_PASSWORD:-causalis-local}
+    volumes:
+      - causalis-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U causalis -d causalis"]
+      interval: 4s
+      timeout: 3s
+      retries: 20
+  app:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile.api
+    environment:
+      DATABASE_URL: postgresql://causalis:${CAUSALIS_DB_PASSWORD:-causalis-local}@postgres:5432/causalis
+      TOMTOM_API_KEY: ${TOMTOM_API_KEY:-}
+      HERE_API_KEY: ${HERE_API_KEY:-}
+      MAPTILER_PUBLIC_KEY: ${MAPTILER_PUBLIC_KEY:-}
+      CAUSALIS_TRAFFIC_PROVIDER: ${CAUSALIS_TRAFFIC_PROVIDER:-modeled}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  causalis-pg:

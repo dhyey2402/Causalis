@@ -1,0 +1,42 @@
+{
+  "datameet_wards": {
+    "requested_url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Ahmedabad/Wards.geojson",
+    "final_url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Ahmedabad/Wards.geojson",
+    "bytes": 1238225,
+    "sha256": "6df8e70d38c0a961912fd9cc6a86e438522f172b836ff9f9da56068ad44fdac1",
+    "last_modified": null,
+    "etag": "\"5391264403e30f2ed0ba777407011b3592a5eba8b0e3997b2aeab497be8be4b5\""
+  },
+  "datameet_commits": {
+    "requested_url": "https://api.github.com/repos/datameet/Municipal_Spatial_Data/commits?path=Ahmedabad/Wards.geojson&per_page=5",
+    "final_url": "https://api.github.com/repos/datameet/Municipal_Spatial_Data/commits?path=Ahmedabad/Wards.geojson&per_page=5",
+    "bytes": 3361,
+    "sha256": "289089829fbefec6846d189338ebd77c0b4c6e86e073345c732aa58ffc7405e4",
+    "last_modified": "Fri, 12 Aug 2016 06:46:51 GMT",
+    "etag": "W/\"289089829fbefec6846d189338ebd77c0b4c6e86e073345c732aa58ffc7405e4\""
+  },
+  "nominatim_amc": {
+    "requested_url": "https://nominatim.openstreetmap.org/search?q=Ahmedabad+Municipal+Corporation%2C+Gujarat%2C+India&format=jsonv2&polygon_geojson=1&extratags=1&limit=10",
+    "final_url": "https://nominatim.openstreetmap.org/search?q=Ahmedabad+Municipal+Corporation%2C+Gujarat%2C+India&format=jsonv2&polygon_geojson=1&extratags=1&limit=10",
+    "bytes": 2173,
+    "sha256": "fb0345526d245fc4653d41931a53885048affdd0e3fd058be11ecdca7c3ad8d7",
+    "last_modified": null,
+    "etag": null
+  },
+  "overpass_boundaries": {
+    "requested_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3B%28relation%2822.80%2C72.35%2C23.22%2C72.80%29%5B%22boundary%22%5D%3Brelation%5B%22name%22~%22Ahmedabad%22%2Ci%5D%5B%22boundary%22%5D%2822.70%2C72.20%2C23.30%2C72.90%29%3B%29%3Bout%20meta%3B%3E%3Bout%20skel%20qt%3B",
+    "final_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3B%28relation%2822.80%2C72.35%2C23.22%2C72.80%29%5B%22boundary%22%5D%3Brelation%5B%22name%22~%22Ahmedabad%22%2Ci%5D%5B%22boundary%22%5D%2822.70%2C72.20%2C23.30%2C72.90%29%3B%29%3Bout%20meta%3B%3E%3Bout%20skel%20qt%3B",
+    "bytes": 2842411,
+    "sha256": "e4f47846f7bfc88dcbd844ee58ebc352fce24555be7d0067182e94fe7ce3dd55",
+    "last_modified": null,
+    "etag": null
+  },
+  "gujarat_pbf": {
+    "requested_url": "https://download.openstreetmap.fr/extracts/asia/india/gujarat.osm.pbf",
+    "final_url": "https://download.openstreetmap.fr/extracts/asia/india/gujarat.osm.pbf",
+    "bytes": 74803824,
+    "sha256": "0774e84325c9b16782ada790c19309178e201b8af943276bfa50ac9b62cb0bc9",
+    "last_modified": "Wed, 25 Nov 2026 00:26:28 GMT",
+    "etag": "\"6b062b34-4756a70\""
+  }
+}

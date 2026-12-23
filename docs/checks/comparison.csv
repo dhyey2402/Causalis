@@ -1,0 +1,129 @@
+﻿sample,area_or_reference,link,road,old_unchanged,old_probe,old_users,starts,baseline_users,usage_status,additional_users_1,additional_users_2,zero_case_dry_pairs,open_min,closure_min,managed_min,managed_available,runtime_sec,run_id
+holdout,Gayatri Dairy Road,e_3345_440375528_14182532901,Gayatri Dairy Road,,,,1818,92,sampled,,,,2.5471,2.5692,2.5695,1,2.488,run_d4561ece76f9f3e7f7be
+holdout,MK Gandhi Marg,e_83461_11743189974_11743177367,MK Gandhi Marg,,,,2011,5,sampled,,,,2.275,2.2756,2.2775,1,9.373,run_fe76c8e91b3a89cdf424
+holdout,Sardar Patel Stadium Road,e_7172_1794354778_1794360171,Sardar Patel Stadium Road,,,,3222,20,sampled,,,,2.2646,2.2671,2.2674,1,16.618,run_a1d5e87ad9b66d8032dc
+holdout,Unnamed road,e_54502_8386756638_14379779519,Unnamed road,,,,154,0,none,1,0,3,2.6773,2.6773,2.6773,0,3.716,run_37eb63d3b3a83e964dca
+holdout,Unnamed road,e_52385_8385932360_8385932367,Unnamed road,,,,149,0,none,0,0,4,2.2193,2.2193,2.2193,0,7.419,run_1b5fb34b362c68e5d368
+holdout,Unnamed road,e_61850_9168972947_9168972948,Unnamed road,,,,1668,1,sampled,,,,2.4391,2.4391,2.4378,1,3.773,run_b748ab92a442d550ae52
+holdout,Unnamed road,e_88836_12913614481_12913614493,Unnamed road,,,,172,1,sampled,,,,1.9443,1.9447,1.9447,1,1.73,run_00561de02d0d7c62c321
+holdout,Unnamed road,e_66589_9824758687_13244764959,Unnamed road,,,,369,2,sampled,,,,1.7757,1.7888,1.7888,1,0.852,run_c2bf13adad43a69e8ac5
+holdout,Unnamed road,e_22996_4235544360_4235544387,Unnamed road,,,,169,0,none,0,0,7,2.1536,2.1536,2.1536,0,2.061,run_5975c6149af4229770ad
+holdout,Unnamed road,e_60434_8404250746_8404250761,Unnamed road,,,,1730,0,none,0,1,4,2.2518,2.2518,2.2518,0,6.763,run_86345b110b023a64924d
+holdout,Unnamed road,e_31022_5629046014_11061448407,Unnamed road,,,,162,0,none,0,0,3,2.3669,2.3669,2.3669,0,2.23,run_57ddf5218081fbcbddde
+holdout,Unnamed road,e_30114_5423937311_8399218567,Unnamed road,,,,825,5,sampled,,,,1.9908,1.9928,1.9932,1,2.169,run_a21918416fa766de1d27
+holdout,Unnamed road,e_38790_6369615903_11158382958,Unnamed road,,,,1840,0,none,2,1,4,2.1137,2.1137,2.1137,0,18.391,run_c78590d94243a5f919d3
+holdout,Unnamed road,e_7090_1794215520_11726438816,Unnamed road,,,,1305,4,sampled,,,,2.3666,2.367,2.3672,1,4.877,run_ebf10603e2391b6bded6
+holdout,Unnamed road,e_27758_4660498941_4660498943,Unnamed road,,,,509,8,sampled,,,,2.9053,2.9088,2.9086,1,1.875,run_74f40dae0479285d3563
+holdout,Unnamed road,e_66304_9824741472_11715967187,Unnamed road,,,,1147,1,sampled,,,,2.3084,2.3119,2.3119,0,4.602,run_e90815c46cfd3f827c5b
+holdout,Unnamed road,e_46813_7085406179_10223235298,Unnamed road,,,,31,0,none,0,0,4,2.3981,2.3981,2.3981,0,1.375,run_9952c9ac25628f29be32
+holdout,Unnamed road,e_21322_4012436683_6362513379,Unnamed road,,,,1573,67,sampled,,,,3.5882,3.599,3.5972,1,2.816,run_668c56cfa71a0664f821
+holdout,Unnamed road,e_23308_4240986898_6375689877,Unnamed road,,,,765,13,sampled,,,,3.1046,3.1075,3.1079,1,1.56,run_ac551f6a3e9fae871e47
+holdout,Unnamed road,e_61498_8407660550_8407660556,Unnamed road,,,,1780,0,none,0,0,4,2.0721,2.0721,2.0721,0,2.686,run_04774241dae634aeec29
+holdout,Unnamed road,e_73532_11088674220_11088674222,Unnamed road,,,,141,0,none,0,0,0,2.8213,2.8213,2.8213,0,3.915,run_64a0001dfc5c7a0ae4fd
+holdout,Unnamed road,e_17108_3379600490_9651746134,Unnamed road,,,,1762,1,sampled,,,,2.2013,2.2014,2.2013,1,2.571,run_2d3de6bc90cef9338812
+holdout,Unnamed road,e_77472_11335450192_11817804128,Unnamed road,,,,1055,0,none,0,1,4,2.8076,2.8076,2.8076,0,2.492,run_bbfa0c3e9599166ccb4f
+holdout,Unnamed road,e_26236_4486302416_12108198031,Unnamed road,,,,170,0,none,1,0,44,2.6911,2.6911,2.6911,0,2.211,run_5ccefe566f44f5d7bd26
+holdout,Unnamed road,e_63252_9182350927_9182350928,Unnamed road,,,,1261,1,sampled,,,,2.6066,2.6066,2.6064,1,7.566,run_fd2db9a3530aaf04c1fa
+holdout,Unnamed road,e_58998_8397508090_11064519923,Unnamed road,,,,157,0,none,0,1,8,2.339,2.339,2.339,0,4.996,run_eb999bd00da41dc053c8
+holdout,Unnamed road,e_67260_9840325942_11689938549,Unnamed road,,,,1984,57,sampled,,,,3.5647,3.584,3.5835,1,9.065,run_7de8562318338662db2d
+holdout,Unnamed road,e_63286_9182350979_9182350984,Unnamed road,,,,1347,0,none,0,0,4,2.7433,2.7433,2.7433,0,17.814,run_a179ca255feb1cc4eefb
+holdout,Unnamed road,e_27230_4493987783_5884314589,Unnamed road,,,,194,0,none,0,0,4,2.044,2.044,2.044,0,1.339,run_12bdd346f18d28f6d992
+holdout,Unnamed road,e_77814_11508083082_11508083090,Unnamed road,,,,36,1,sampled,,,,2.1342,2.14,2.14,1,1.596,run_30211931d4bab86b6de1
+holdout,Unnamed road,e_4504_1837613726_831315617,Unnamed road,,,,2112,148,sampled,,,,6.5589,6.5782,6.5791,1,12.934,run_873fb4ac18921281d06a
+holdout,Unnamed road,e_79185_11681573189_11681573191,Unnamed road,,,,2786,6,sampled,,,,2.0831,2.2045,2.2045,0,17.645,run_65c0d2d12083d0308789
+results,01 Gota,e_89040_13568801524_13568801525,Unnamed road,True,bypass,0,208,0,none,0,0,0,1.999,1.999,1.999,0,0.683,run_b0bfb83e8bf7d4efc551
+results,02 Chandlodia,e_26929_6025931208_4488246680,SG Highway,False,rerouted,57,183,16,sampled,,,,10.4735,10.5533,10.5533,1,18.166,run_3576af490c9f55798094
+results,03 Chandkheda,e_28083_4662283962_8407550163,Unnamed road,False,rerouted,23,1632,12,sampled,,,,2.3297,2.3316,2.3335,1,2.31,run_9b93b5d846f9619567e0
+results,04 Sabarmati,e_30092_5423937301_8399225329,SHAMALBHAI LALLUBHAI PATEL ROAD,False,rerouted,106,473,4,sampled,,,,2.1287,2.1326,2.1327,1,3.506,run_dc8865a0cb988c41ebbd
+results,05 Ranip,e_27644_4590670741_4590670743,Unnamed road,True,rerouted,0,474,10,sampled,,,,2.2734,2.2759,2.2759,1,0.93,run_c0c94758199fa3f99d34
+results,06 New Wadaj,e_6994_1793130703_1793130704,Radhaswami Road,False,rerouted,119,620,12,sampled,,,,2.6068,2.6166,2.6173,1,6.632,run_ebb3fb83993e0576913c
+results,07 Ghatlodia,e_75558_11152325447_11152325448,Unnamed road,True,no_path,0,234,0,none,0,1,4,2.4098,2.4098,2.4098,0,4.035,run_9b420109d8c1faeb7d76
+results,08 Thaltej,e_8976_1828608581_1828608554,Unnamed road,False,rerouted,367,1353,115,sampled,,,,5.2809,5.3503,5.3516,1,3.552,run_8753b0e1ca6ac4760e6e
+results,09 Naranpura,e_82232_11726437963_11726437967,Unnamed road,False,rerouted,88,1145,1,sampled,,,,3.6737,3.6739,3.6736,1,6.406,run_4b482519db76731f715c
+results,10 S.P.Stadium,e_6464_1789933287_6383108039,Subhash Bridge,False,rerouted,127,303,6,sampled,,,,2.1184,2.1291,2.1292,1,0.798,run_a49f01da710044ce900b
+results,11 Sardarnagar,e_40748_6380411208_6380411211,Unnamed road,False,rerouted,0,1371,0,none,0,0,0,2.1993,2.1993,2.1993,0,2.515,run_c206b3d64bc9aa831adb
+results,12 Naroda,e_64839_9732507952_9732507955,Nava Naroda Road,False,rerouted,281,708,44,sampled,,,,3.2616,3.2956,3.2965,1,3.209,run_559e815570a5d0831fe8
+results,13 Saijpur Bogha,e_87913_12573394549_12573394550,Unnamed road,True,rerouted,0,600,0,none,0,2,7,2.2999,2.2999,2.2999,0,2.527,run_7296281bcacb1688f9d5
+results,14 Kubernagr,e_73883_11096462731_11726818440,Rakhiyal Road,False,no_path,854,2869,226,sampled,,,,4.9998,5.3485,5.348,1,12.072,run_8827d1e9e9b16555f383
+results,15 Asarwa,e_87445_12169867790_12169867791,Unnamed road,False,rerouted,520,1751,101,sampled,,,,3.2248,3.2675,3.2699,1,3.793,run_4ce59224515c8d1b8c10
+results,16 Shahibag,e_9831_11809204103_1832893207,Unnamed road,False,rerouted,41,344,25,sampled,,,,2.9573,2.9953,2.9957,1,4.683,run_657a371d60358b027dda
+results,17 Shahpur,e_13889_1909857379_3289950707,Unnamed road,True,rerouted,0,490,0,none,0,1,4,2.8443,2.8443,2.8443,0,1.584,run_879da06bf26f4d40368f
+results,18 Navrangpura,e_7687_1795587602_1795587579,Shivranjani Flyover,False,no_path,386,1236,119,sampled,,,,5.7529,6.6047,6.6073,1,5.529,run_9ff1a141ba76d6b1500e
+results,19 Bodakdev,e_46429_7081581393_11696854546,Unnamed road,True,no_path,0,116,0,none,0,0,4,2.2803,2.2803,2.2803,0,4.075,run_6d490f6769627c0c9738
+results,20 Jodhpur,e_63922_11675121128_9318855262,NH147,False,rerouted,901,2522,333,sampled,,,,7.6556,7.6828,7.6798,1,12.996,run_a8ad372d8f12dd670ae4
+results,21 Dariyapur,e_16575_3343692909_3893251900,Unnamed road,False,rerouted,224,883,4,sampled,,,,2.667,2.6676,2.667,1,1.834,run_aac8b49df55c9492b9b4
+results,22 India Colony,e_81047_11697296156_11697296144,Maharana Pratap Flyover,False,no_path,451,2551,138,sampled,,,,2.9547,3.2433,3.2435,1,11.996,run_dacb82a5c356507a3a8e
+results,23 Thakkarbapanagar,e_77964_11521423742_11521423743,Unnamed road,True,no_path,0,1331,0,none,1,0,4,2.2843,2.2843,2.2843,0,7.131,run_e7a7a0747596168c6071
+results,24 Nikol,e_44749_6880613507_10291209511,Unnamed road,True,rerouted,0,898,16,sampled,,,,1.9658,1.9818,1.9809,1,1.666,run_0bcd43e7678bd0eee008
+results,25 Viratnagar,e_83457_11743130040_11743130041,Unnamed road,True,no_path,0,406,0,none,0,0,4,2.3308,2.3308,2.3308,0,6.342,run_2762c522f978e693e709
+results,26 Bapunagar,e_22791_4235486419_4235486470,Unnamed road,True,rerouted,0,865,1,sampled,,,,2.2296,2.2303,2.2301,1,3.211,run_fb23c724678ebf3f93cb
+results,27 Saraspur-Rakhiyal,e_4615_983266381_7093045620,Unnamed road,False,rerouted,426,1741,8,sampled,,,,2.0405,2.0431,2.0435,1,3.567,run_37f2c372c93e5f567a66
+results,28 Khadia,e_11639_2592386025_1837676256,Unnamed road,False,no_path,721,1761,332,sampled,,,,7.0854,7.1945,7.2001,1,19.266,run_bf50326e778a279960bd
+results,29 Jamalpur,e_33454_5708293102_11268573295,Unnamed road,False,rerouted,87,921,7,sampled,,,,2.3775,2.3802,2.3808,1,3.556,run_c6420abb8fe9d4101a10
+results,30 Paldi,e_365_323122971_323122969,Sardar Bridge,False,no_path,1351,3192,431,sampled,,,,5.6731,6.7874,6.7872,1,13.114,run_a0f0302b895c73c4f4af
+results,31 Vasna,e_29648_5326882801_5326882804,Unnamed road,True,rerouted,0,3097,1,sampled,,,,2.3189,2.319,2.3228,1,10.994,run_be13978c2b7fe76d6078
+results,32 Vejalpur,e_1879_1877234617_429417829,Unnamed road,False,rerouted,144,780,2,sampled,,,,2.5133,2.5136,2.5137,1,2.773,run_6091f40cd4934f3f10b2
+results,33 Sarkhej,e_43907_11586548790_6865994477,VIP Road,False,rerouted,409,1012,11,sampled,,,,2.4177,2.4282,2.4283,1,1.656,run_0558ee852d9d1e75a493
+results,34 Maktampura,e_70624_11009510036_11009583085,Unnamed road,True,bypass,0,22,0,none,0,0,0,2.7224,2.7224,2.7224,0,0.384,run_0e4d3269da3c96ea7bb6
+results,35 Baherampura,e_70784_11013634666_12086603562,Unnamed road,False,rerouted,24,129,0,none,3,2,15,2.3548,2.3548,2.3548,0,1.53,run_aee1a006540895acbbb2
+results,36 Danilimda,e_6072_11726787254_1786068539,Unnamed road,False,no_path,1494,4359,793,sampled,,,,7.3302,9.4524,9.4576,1,40.358,run_0ef1586043c5c9ebea3f
+results,37 Maninagar,e_48786_7843113585_9882800455,Unnamed road,False,rerouted,289,2428,48,sampled,,,,2.0911,2.0967,2.0966,1,5.757,run_ad2d8910d8ca7f8860dc
+results,38 Gomtipur,e_63404_9182406068_9182483117,Unnamed road,True,rerouted,0,850,1,sampled,,,,2.4303,2.4304,2.4304,1,2.725,run_adaadae7aa6444b7d4f4
+results,39 Amraiwadi,e_10445_1835234423_6375355440,Unnamed road,False,rerouted,82,330,20,sampled,,,,3.7394,3.7539,3.7538,1,5.357,run_8a01b26c91665f057c5d
+results,40 Odhav,e_11884_5720086599_1839700463,Unnamed road,False,rerouted,446,654,36,sampled,,,,4.25,4.2601,4.2604,1,3.616,run_5131d70e3b2da888111b
+results,41 Vastral,e_23412_4240987091_11011890868,Unnamed road,True,rerouted,0,361,0,none,1,2,4,2.4219,2.4219,2.4219,0,0.947,run_d533cb4f0e3acef19f06
+results,42 Indrapuri,e_80514_11696326970_14173692033,NH8,False,rerouted,296,887,87,sampled,,,,4.1829,4.2129,4.2156,1,7.379,run_7ab9b2aba02cd1f92995
+results,43 Bhaipura Hatkeshwar,e_31167_5679850628_11693193403,Unnamed road,True,no_path,0,491,0,none,0,0,4,2.0251,2.0251,2.0251,0,3.47,run_da3ce70a9f6904a9e4b3
+results,44 Khokhra,e_44646_6880337885_12116347347,Unnamed road,True,no_path,0,999,1,sampled,,,,2.2281,2.254,2.254,0,9.577,run_64d6eb2b8590c8b8402a
+results,45 Isanpur,e_11083_1836189402_1836189408,Unnamed road,True,rerouted,0,396,2,sampled,,,,2.7035,2.7145,2.7145,1,6.446,run_a2311b6a23665ee7016b
+results,46 Lambha,e_27001_4488303676_9824769419,Lambha Mandir Road,False,rerouted,92,140,10,sampled,,,,5.3691,5.3827,5.3827,1,2.957,run_2c7962936977654fe060
+results,47 Vatva,e_68008_9840445737_9840445745,Unnamed road,True,rerouted,0,1043,2,sampled,,,,2.4541,2.4543,2.4543,1,5.17,run_fc39ea77afda2e611cfc
+results,48 Ramol Hathijan,e_80362_11693538812_11693538813,SH3,False,no_path,304,514,79,sampled,,,,11.0793,11.4621,11.4692,1,11.039,run_135ac1bb070124baee50
+wards,01 GOTA,e_24438_4300230114_6362033507,Unnamed road,True,no_path,0,867,0,none,1,1,2,2.3417,2.3417,2.3417,0,2.565,run_6a35f406b56749786df3
+wards,02 CHANDLODIA,e_85118_11786289384_11786289385,Unnamed road,True,no_path,0,974,1,sampled,,,,2.5188,2.5414,2.5414,0,2.669,run_2f279798f9b76202e3e8
+wards,03 CHANDKHEDA,e_37397_6347082010_8393573697,Unnamed road,True,rerouted,0,2108,1,sampled,,,,2.4795,2.4798,2.4785,1,6.851,run_f080f7227fef4ca0b334
+wards,04 SABARMATI,e_37881_6361745325_6361745343,Haribhai Hathibhai Patel Road,False,rerouted,211,2045,25,sampled,,,,2.0038,2.0059,2.0072,1,2.405,run_62ed8b78c45350980064
+wards,05 RANIP,e_29364_5239600010_5239600013,Unnamed road,True,rerouted,0,2107,1,sampled,,,,2.2462,2.2463,2.2432,1,4.505,run_47ff11d3dcedd639f114
+wards,06 NEW WADAJ,e_8370_1812474550_11730452021,Unnamed road,False,no_path,566,2788,13,sampled,,,,2.4247,2.4856,2.4851,1,8.479,run_c3b8dd94d8f8d83201d7
+wards,07 GHATLODIA,e_645_325098145_11726715697,Unnamed road,False,no_path,1490,3764,669,sampled,,,,7.3752,10.6702,10.6916,1,52.997,run_7007449e1386eb9ccfd0
+wards,08 THALTEJ,e_18323_3472529595_3472548593,Unnamed road,True,rerouted,0,2402,6,sampled,,,,1.9358,1.9365,1.937,1,3.79,run_cb9d61d8528376aba6b0
+wards,09 NARANPURA,e_1104_1830794208_429001520,Unnamed road,False,rerouted,44,3189,144,sampled,,,,2.3351,2.3365,2.3368,1,7.264,run_ac9b64d3467acd7a86f2
+wards,10 S.P.STADIUM,e_8483_1812556503_1812556546,Unnamed road,False,rerouted,394,2198,5,sampled,,,,2.4236,2.424,2.4231,1,2.554,run_fa452b1df074e4742488
+wards,11 SARDARNAGAR,e_22422_4235442887_4235443027,Unnamed road,True,rerouted,0,1483,0,none,0,1,5,1.9813,1.9813,1.9813,0,4.202,run_e5063e8a8d22d66440de
+wards,12 NARODA,e_25757_11726898686_4483298703,Canal road,False,rerouted,432,2253,17,sampled,,,,2.5845,2.5885,2.5894,1,3.718,run_a38abc1c4612a2ad79d7
+wards,13 SAIJPUR BOGHA,e_34618_5724595228_11082370919,Unnamed road,True,no_path,0,588,1,sampled,,,,2.0567,2.1281,2.1281,0,4.022,run_e777216307a1b06eb655
+wards,14 KUBERNAGR,e_41713_6380767355_6380767393,Unnamed road,False,rerouted,655,235,0,none,0,0,0,3.4337,3.4337,3.4337,0,0.857,run_8d1374bdfaaea9be52cc
+wards,15 ASARWA,e_9978_1834955365_1834955352,Unnamed road,False,rerouted,830,1413,34,sampled,,,,2.0023,2.0289,2.0302,1,5.075,run_30d645536b68fba8136c
+wards,16 SHAHIBAG,e_68407_9873800731_11158312661,Unnamed road,True,rerouted,0,910,8,sampled,,,,2.2792,2.2813,2.281,1,5.319,run_708ea3dde4d42a470b34
+wards,17 SHAHPUR,e_14142_1967251486_3893292511,Unnamed road,True,rerouted,0,1298,1,sampled,,,,2.8252,2.8252,2.8251,1,4.108,run_613154e75cc334762618
+wards,18 NAVRANGPURA,e_14995_3298279734_11676288376,Unnamed road,True,rerouted,0,1926,0,none,0,0,2,2.3994,2.3994,2.3994,0,3.988,run_0b2cc0689029efc63182
+wards,19 BODAKDEV,e_12404_1854073907_5424445826,Unnamed road,False,rerouted,14,632,4,sampled,,,,2.5416,2.5423,2.5421,1,1.293,run_d5b7c025955bea093de2
+wards,20 JODHPUR,e_48431_7230751344_9886328939,Unnamed road,True,rerouted,0,2025,0,none,0,0,0,2.4377,2.4377,2.4377,0,2.211,run_e4853df69f49051f2c74
+wards,21 DARIYAPUR,e_21198_3893252063_5178250594,Unnamed road,True,rerouted,0,1863,0,none,0,0,0,2.6897,2.6897,2.6897,0,3.056,run_8a9ad4b1d43ba2109b5a
+wards,22 INDIA COLONY,e_42061_6380774262_6380774263,Unnamed road,True,no_path,0,1789,1,sampled,,,,2.3228,2.3486,2.3486,0,9.752,run_4dd2479d0310b4cdea7f
+wards,23 THAKKARBAPANAGAR,e_69264_11250638720_10202113792,Unnamed road,False,no_path,614,1856,33,sampled,,,,2.801,3.0075,3.0079,1,5.227,run_b4ec9ba23fdd44d68fe1
+wards,24 NIKOL,e_13563_1877511844_5728333285,Unnamed road,True,no_path,0,2038,1,sampled,,,,2.1231,2.1693,2.1693,0,4.31,run_799ecc08366428ba8393
+wards,25 VIRATNAGAR,e_8100_1806056045_9182380113,Unnamed road,True,rerouted,0,3688,9,sampled,,,,2.4179,2.421,2.4202,1,7.526,run_50477ffee9767c14bcb9
+wards,26 BAPUNAGAR,e_22960_4235544336_4235544381,Unnamed road,False,rerouted,0,2499,0,none,1,0,2,2.34,2.34,2.34,0,5.646,run_b18009fe70625e688cca
+wards,27 SARASPUR-RAKHIYAL,e_86443_12086650064_12086650061,Unnamed road,False,no_path,574,1982,42,sampled,,,,2.2774,2.2844,2.2835,1,9.288,run_2ce9d95a0a146082f813
+wards,28 KHADIA,e_408_323126882_7093045600,Unnamed road,False,rerouted,1445,3355,639,sampled,,,,4.8474,4.8981,4.9012,1,14.929,run_eabb718b6d9dfc1aeb05
+wards,29 JAMALPUR,e_47565_7090419706_7090419711,Unnamed road,True,rerouted,0,1802,8,sampled,,,,2.458,2.4591,2.4601,1,5.92,run_62637715c2aa49c97adb
+wards,30 PALDI,e_64193_9570340595_13333089887,Unnamed road,True,rerouted,0,1870,9,sampled,,,,2.2434,2.2441,2.2442,1,2.345,run_4e010167fefadb52d1d2
+wards,31 VASNA,e_71930_11056544677_11056571418,Unnamed road,True,no_path,0,2167,0,none,1,0,4,2.359,2.359,2.359,0,5.265,run_626da600ad3702275c76
+wards,32 VEJALPUR,e_47335_7087431966_11098806122,Vastrapur railway station road,False,rerouted,661,2737,217,sampled,,,,2.3291,2.3772,2.3781,1,6.242,run_c6b6f554c5e8751e6771
+wards,33 SARKHEJ,e_75729_11162809679_11162809682,Shantipura Flyover,False,no_path,641,475,63,sampled,,,,8.5595,8.6581,8.6679,1,4.723,run_8148057c79f0f71cc2d0
+wards,34 MAKTAMPURA,e_89113_13942595251_13942595252,Unnamed road,True,no_path,0,69,1,sampled,,,,3.2818,3.3543,3.3543,0,4.815,run_695497198ea486bffbc5
+wards,35 BAHERAMPURA,e_28722_4680303611_11283312767,Unnamed road,True,rerouted,0,778,7,sampled,,,,2.6113,2.6161,2.6159,1,3.293,run_a0e16632162b777c58b1
+wards,36 DANILIMDA,e_11507_1837577819_5692938515,Unnamed road,False,rerouted,1318,3099,259,sampled,,,,3.4162,3.4481,3.4487,1,24.48,run_68a96b375044c86f38cb
+wards,37 MANINAGAR,e_17611_3421255318_6375354761,Unnamed road,False,rerouted,994,2684,17,sampled,,,,2.2617,2.2623,2.2622,1,2.728,run_7f155fa5845b6b11f2ea
+wards,38 GOMTIPUR,e_4647_983266644_9182406099,Unnamed road,True,bypass,0,1945,0,none,0,0,0,2.3326,2.3326,2.3326,0,7.595,run_09141aa6691b403bb1e7
+wards,39 AMRAIWADI,e_39922_6375355806_6375355807,Unnamed road,True,rerouted,0,2430,0,none,0,1,6,2.4936,2.4936,2.4936,0,4.062,run_7d2fb35d4f9cae80e0c3
+wards,40 ODHAV,e_72461_11066260298_11066260300,Unnamed road,True,no_path,0,2226,1,sampled,,,,2.3469,2.3688,2.3688,0,6.129,run_c9a8edcd54e09a1f56e7
+wards,41 VASTRAL,e_68817_9911048752_11082784358,Unnamed road,True,rerouted,0,1312,13,sampled,,,,2.8651,2.8693,2.87,1,1.904,run_c4671fa7dfd5a6c3ffc7
+wards,42 INDRAPURI,e_23706_6367624629_4241101521,Unnamed road,False,rerouted,659,3269,60,sampled,,,,2.4052,2.416,2.4157,1,6.443,run_62fdbd567645d78202cc
+wards,43 BHAIPURA HATKESHWAR,e_75701_11160277251_11160277252,Unnamed road,True,no_path,0,2109,2,sampled,,,,2.5437,2.613,2.613,0,9.224,run_b9c0f7db468319ad07b3
+wards,44 KHOKHRA,e_3692_440413217_4486822126,Unnamed road,False,rerouted,507,3003,0,none,0,0,0,2.2376,2.2376,2.2376,0,5.325,run_ac481ee2a231e60caea6
+wards,45 ISANPUR,e_11025_1836183340_11721762297,Unnamed road,False,rerouted,20,3172,10,sampled,,,,2.5309,2.5327,2.534,1,6.515,run_5a528ab6b68290e72d49
+wards,46 LAMBHA,e_27231_4493988592_11254428026,Unnamed road,False,rerouted,98,291,22,sampled,,,,1.8131,1.8516,1.8514,1,0.651,run_35eaf5e4205b1a4fe6d0
+wards,47 VATVA,e_67439_9840358434_9840358436,Unnamed road,False,rerouted,307,1989,1,sampled,,,,2.8136,2.814,2.8153,1,5.712,run_6af6cc60c4b4fc878ec8
+wards,48 RAMOL HATHIJAN,e_67175_9840321383_9840321385,Unnamed road,False,rerouted,344,1616,3,sampled,,,,2.5032,2.5036,2.5033,1,3.152,run_fb9e8b81687eb93db87f

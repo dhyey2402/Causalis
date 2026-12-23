@@ -1,0 +1,26 @@
+CAUSALIS | Urban Decision Intelligence & Traffic Simulation Platform (Ahmedabad)
+
+WINDOWS
+1. Extract the full archive to a new folder, e.g. D:\CAUSALIS24\Causalis_AI.
+   Keep your old build. Do not run inside the ZIP. Close other servers on port 8000.
+2. To keep your keys, copy only .env from your old installation into the new Causalis_AI folder.
+   Open Causalis_AI. Double-click Start_Pilot.bat. You need the Windows py launcher
+   and Python 3.10 or later. First use needs internet for pip. The script creates a new
+   virtual environment and copies .env.example to .env only when .env is absent.
+3. Leave the console open. Visit http://127.0.0.1:8000 and check for API Backend.
+   Stop with Ctrl+C in the console. Restart the same batch file after .env changes.
+   No Node installation, PostgreSQL server or API key needed for modeled demonstrations.
+4. If setup fails, open PowerShell in Causalis_AI and run
+   py -3 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe launch.py --port 8000
+
+BUILD 2.4.0
+Check the header for 2.4.0. Keep the old folder intact for rollback. Copy your existing .env to this new folder if required. Never send it to others.
+Open docs/VERIFICATION.md for current results. Retire older slides with numeric results until refreshed.
+In a second PowerShell window in Causalis_AI run
+.\.venv\Scripts\python.exe scripts\verify_local.py
+For a separate current speed test with a local key run
+.\.venv\Scripts\python.exe scripts\presentation_check.py --live --link e_489_323135948_323133748
+Use Street and Modeled IST Diurnal when offline. After initial setup disconnect Wi-Fi, restart, change the closure duration to 75 minutes and run again. Confirm fresh calculation, replay and Print/PDF. Satellite imagery requires connectivity.
+Technical notes, field import and limitations are in docs/ENGINE.md. Run locally for evaluation only.

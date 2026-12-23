@@ -1,0 +1,59 @@
+{
+  "examples": [
+    {
+      "id": "subhash-bridge-dec-2025",
+      "title": "Subhash Bridge Structural Closure (4 Dec 2025)",
+      "summary": "Documented emergency closure of the 53-year-old Subhash Bridge over the Sabarmati River after structural settlement and cracks were observed near Pillar 9 during evening peak hours on 4 December 2025.",
+      "documented_facts": {
+        "road_name": "Subhash Bridge",
+        "date_ist": "2025-12-04",
+        "initial_duration_reported": "5-day emergency inspection closure, later extended indefinitely and followed by demolition/replacement approval",
+        "reported_timing": "Evening peak hours on 4 December 2025",
+        "diversion_advisory": [
+          "Chandkheda and Sabarmati traffic diverted via Chimanbhai Patel Bridge -> Prabodh Raval Circle -> Ranip -> Vadaj Circle -> Maharshi Dadhichi Bridge toward Shahibaug and Civil Hospital.",
+          "Northern bypass option via Bhat-Koteshwar Road -> Indira Bridge -> Airport Road.",
+          "Shahibaug toward West Zone diverted via Namaste Circle -> Kendriya Vidyalaya Cut -> Devjipura -> Dadhichi Bridge -> Vadaj Circle -> Ranip."
+        ],
+        "sources": [
+          {
+            "publisher": "DeshGujarat",
+            "title": "Subhash Bridge in Ahmedabad closed for 5 days for inspection after settlement/cracks noticed",
+            "date": "2025-12-04",
+            "url": "https://deshgujarat.com/"
+          },
+          {
+            "publisher": "The Times of India (Ahmedabad)",
+            "title": "Subhash Bridge closed after cracks/settlement near pillar; traffic police announce diversions",
+            "date": "2025-12-05",
+            "url": "https://timesofindia.indiatimes.com/city/ahmedabad"
+          },
+          {
+            "publisher": "The Indian Express (Ahmedabad)",
+            "title": "Subhash Bridge shutdown causes peak-hour gridlock across Ranip, Vadaj and Shahibaug",
+            "date": "2025-12-05",
+            "url": "https://indianexpress.com/section/cities/ahmedabad/"
+          }
+        ]
+      },
+      "inferred_and_modeled_inputs": {
+        "inferred_start_time_ist": "17:30 (inferred evening peak start because press reports state 'evening peak hours' without an exact minute timestamp)",
+        "simulated_window_min": 120,
+        "demand_and_speeds": "Simulated using the modeled IST evening weekday diurnal profile (1.28x-1.35x). Independent loop/probe speed measurements from 4 Dec 2025 are unavailable in this environment.",
+        "validation_disclaimer": "The Subhash Bridge closure event and police diversion corridors are documented by credible news reports; the computed travel-time delays, queue lengths, and detour volumes below are simulated counterfactuals rather than measured sensor counts."
+      },
+      "default_config": {
+        "road_query": "Subhash Bridge",
+        "direction": "both",
+        "closure_date": "2025-12-04",
+        "start_time_ist": "17:30",
+        "duration_min": 120,
+        "warmup_min": 45,
+        "recovery_min": 90,
+        "rain_mm_h": 0.0,
+        "demand_scale": 1.1,
+        "seed": 20251204,
+        "replications": 1
+      }
+    }
+  ]
+}

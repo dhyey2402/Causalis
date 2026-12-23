@@ -1,0 +1,14 @@
+CAUSALIS bundled software
+
+Pyodide 0.28.3 supplies CPython 3.13.2 compiled to WebAssembly. The self-hosted loader, interpreter, Python standard library and lock file come from the unmodified pyodide npm distribution. Source and license information:
+https://github.com/pyodide/pyodide/tree/0.28.3
+https://github.com/python/cpython/tree/v3.13.2
+
+The interface uses Next.js, React, React DOM, Inter and IBM Plex Mono.
+Package versions are pinned in frontend/package-lock.json. License texts from the distributed packages accompany this notice.
+https://github.com/vercel/next.js
+https://github.com/facebook/react
+https://github.com/rsms/inter
+https://github.com/IBM/plex
+
+The model weights used to verify local inference are identified by repository, revision and SHA-256 in the archived neural review. They are not distributed as part of this application.
